@@ -1,0 +1,23 @@
+Thomas und Sara sind Studenten an der Universität Hamburg.
+Thomas ist zweiundzwanzig Jahre alt. Er kommt aus Dresden und studiert Informatik.
+Sara ist neu an der Uni. Sie heißt Sara Kim und ist vierundzwanzig Jahre alt.
+Sara kommt aus Südkorea, aber sie wohnt jetzt in Hamburg.
+„Hallo! Ich heiße Thomas. Ich komme aus Dresden. Und du?"
+„Hallo! Ich bin Sara. Ich komme aus Seoul. Ich studiere Medizin."
+„Bist du Koreanerin?", fragt Thomas.
+„Ja, ich bin Koreanerin. Und du? Bist du Hamburger?"
+„Nein, ich komme aus Dresden. Aber Hamburg ist sehr schön!", antwortet Thomas.
+„Wie alt bist du, Thomas?", fragt Sara.
+„Ich bin zweiundzwanzig. Und du?", antwortet Thomas.
+„Ich bin vierundzwanzig Jahre alt.", sagt Sara.
+Dann kommt ein anderer Student. Er heißt Miguel.
+Miguel ist Spanier. Er kommt aus Madrid und studiert Wirtschaft.
+Er ist sechsundzwanzig Jahre alt und spricht drei Sprachen.
+„Hallo! Ich bin Miguel. Ich spreche Spanisch, Deutsch und auch ein bisschen Englisch."
+„Sprichst du auch Französisch?", fragt Thomas.
+„Nein, ich spreche kein Französisch. Aber mein Deutsch ist gut!", sagt Miguel.
+„Woher kommst du, Miguel?", fragt Sara.
+„Ich komme aus Madrid. Das ist die Hauptstadt von Spanien.", antwortet Miguel.
+Thomas, Sara und Miguel sind jetzt Freunde.
+Sie kommen aus drei Ländern: Deutschland, Südkorea und Spanien.
+Alle drei studieren in Hamburg und sprechen jeden Tag Deutsch.

@@ -2,7 +2,1092 @@
   {
     "id": "Anna_kauft_Brot",
     "title": "Anna kauft Brot",
-    "description": "Anna lives in Munich and starts her day with a trip to the market.",
-    "level": "A1"
+    "level": "A1",
+    "unit": 1,
+    "status": "available",
+    "description": "Follow Anna through her morning routine in Munich — a simple story covering everyday present-tense German.",
+    "language_focus": {
+      "grammar": [
+        "Present tense (Präsens) of regular verbs: kaufen, wohnen, gehen",
+        "Separable verb: aufstehen (steht … auf)",
+        "Basic SVO sentence structure",
+        "Definite articles der/die/das in nominative",
+        "Third-person singular verb ending -t"
+      ],
+      "vocabulary": [
+        "Food items: Brot, Käse, Äpfel",
+        "Daily routine: aufstehen, Frühstück, Kaffee",
+        "Market & shopping: Markt, Verkäufer, bezahlen, Euro",
+        "Greetings: Guten Morgen, Auf Wiedersehen, Danke",
+        "Places: München, Markt, Hause"
+      ],
+      "communicative_functions": [
+        "Greeting someone formally and informally",
+        "Asking how someone is (Wie geht es dir?)",
+        "Responding to a greeting (Mir geht es gut)",
+        "Saying goodbye",
+        "Basic transaction at a market"
+      ]
+    }
+  },
+  {
+    "id": "Hallo_ich_bin",
+    "title": "Hallo, ich bin …",
+    "level": "A1",
+    "unit": 1,
+    "status": "available",
+    "description": "Learn to introduce yourself — your name, age, where you're from, and what you do.",
+    "language_focus": {
+      "grammar": [
+        "Verb sein (to be): ich bin, du bist, er/sie ist",
+        "Verb heißen (to be called): ich heiße",
+        "Verb kommen (to come from): ich komme aus",
+        "Personal pronouns nominative: ich, du, er, sie, wir, ihr, Sie",
+        "Yes/no questions: Bist du …? Kommst du …?"
+      ],
+      "vocabulary": [
+        "Countries and nationalities: Deutschland, Österreich, deutsch, österreichisch",
+        "Common first names and surnames",
+        "Age: Ich bin … Jahre alt",
+        "Occupations: Lehrer, Arzt, Student, Ingenieur",
+        "Polite forms: bitte, danke, Entschuldigung"
+      ],
+      "communicative_functions": [
+        "Introducing yourself by name",
+        "Stating your age",
+        "Saying where you are from",
+        "Stating your occupation",
+        "Asking someone else for the same information"
+      ]
+    }
+  },
+  {
+    "id": "Das_Alphabet_und_Aussprache",
+    "title": "Das Alphabet und Aussprache",
+    "level": "A1",
+    "unit": 1,
+    "status": "coming_soon",
+    "description": "Master the German alphabet, special characters (Umlauts), and the rules of German pronunciation.",
+    "language_focus": {
+      "grammar": [
+        "The 26 letters plus ä, ö, ü, ß",
+        "Letter names used when spelling aloud",
+        "Pronunciation rules: ch, sch, st, sp, ie, ei",
+        "Word stress patterns in German",
+        "Differences from English pronunciation"
+      ],
+      "vocabulary": [
+        "Spelling out names: Wie schreibt man das?",
+        "Email and address vocabulary",
+        "Telephone alphabet (Anton, Berta, Caesar …)",
+        "Common loanwords with German pronunciation",
+        "Numbers used in phone numbers and postcodes"
+      ],
+      "communicative_functions": [
+        "Spelling your name letter by letter",
+        "Asking someone to spell something: Wie schreibt man das?",
+        "Reading signs and notices aloud",
+        "Giving your email address or phone number",
+        "Understanding spelled-out words on the phone"
+      ]
+    }
+  },
+  {
+    "id": "Zahlen_und_Preise",
+    "title": "Zahlen und Preise",
+    "level": "A1",
+    "unit": 1,
+    "status": "coming_soon",
+    "description": "Count from 0 to 1,000,000, understand prices, and use numbers in everyday situations.",
+    "language_focus": {
+      "grammar": [
+        "Cardinal numbers 0–1,000,000",
+        "Ordinal numbers 1st–31st (der erste, der zweite …)",
+        "Euro and Cent usage: fünf Euro zwanzig",
+        "Number agreement in sentences",
+        "Plurals with numbers: drei Äpfel, zehn Euro"
+      ],
+      "vocabulary": [
+        "Money: Euro, Cent, Preis, kostet, zahlen",
+        "Quantities: ein Kilo, eine Flasche, ein Liter",
+        "Asking prices: Wie viel kostet …? Was macht das?",
+        "Approximate numbers: ungefähr, circa",
+        "Floor numbers: Erdgeschoss, erstes Stockwerk"
+      ],
+      "communicative_functions": [
+        "Asking how much something costs",
+        "Stating and understanding prices",
+        "Counting objects",
+        "Giving your phone number or address number",
+        "Understanding a receipt or price tag"
+      ]
+    }
+  },
+  {
+    "id": "Meine_Familie",
+    "title": "Meine Familie",
+    "level": "A1",
+    "unit": 2,
+    "status": "coming_soon",
+    "description": "Talk about your family members, describe relationships, and use possessive adjectives.",
+    "language_focus": {
+      "grammar": [
+        "Possessive adjectives nominative: mein, dein, sein, ihr, unser",
+        "Feminine suffix -in: Bruder → Schwester, Lehrer → Lehrerin",
+        "haben (to have): ich habe, du hast, er/sie hat",
+        "Adjectives after sein: meine Mutter ist nett",
+        "Plural nouns for family members"
+      ],
+      "vocabulary": [
+        "Immediate family: Mutter, Vater, Bruder, Schwester, Kind",
+        "Extended family: Oma, Opa, Tante, Onkel, Cousin",
+        "Relationships: verheiratet, ledig, geschieden",
+        "Describing people: groß, klein, jung, alt, nett, lustig",
+        "Hast du Geschwister? Wie viele Kinder hast du?"
+      ],
+      "communicative_functions": [
+        "Introducing family members",
+        "Describing what someone looks like or is like",
+        "Asking about someone's family",
+        "Talking about marital status",
+        "Saying how many siblings or children you have"
+      ]
+    }
+  },
+  {
+    "id": "Berufe_und_Arbeit",
+    "title": "Berufe und Arbeit",
+    "level": "A1",
+    "unit": 2,
+    "status": "coming_soon",
+    "description": "Discuss occupations, workplaces, and daily work life using professions without articles.",
+    "language_focus": {
+      "grammar": [
+        "Professions after sein take no article: Ich bin Ärztin",
+        "Masculine/feminine profession pairs: Lehrer/Lehrerin",
+        "Verb arbeiten: ich arbeite als …, ich arbeite bei …",
+        "Wo-questions: Wo arbeitest du?",
+        "Preposition als (as): Ich arbeite als Ingenieur"
+      ],
+      "vocabulary": [
+        "Common professions: Arzt, Lehrerin, Koch, Polizist, Ingenieur, Verkäuferin",
+        "Workplaces: Büro, Krankenhaus, Schule, Restaurant, Fabrik",
+        "Work verbs: arbeiten, verdienen, beginnen, aufhören",
+        "Work schedule: Vollzeit, Teilzeit, Schicht, Urlaub",
+        "Useful phrases: Ich bin selbstständig. Ich bin Student."
+      ],
+      "communicative_functions": [
+        "Saying what your job is",
+        "Asking someone about their job",
+        "Saying where you work",
+        "Describing a simple work routine",
+        "Writing a basic professional introduction"
+      ]
+    }
+  },
+  {
+    "id": "Laender_und_Nationalitaeten",
+    "title": "Länder und Nationalitäten",
+    "level": "A1",
+    "unit": 2,
+    "status": "coming_soon",
+    "description": "Name countries, nationalities, and languages, and say where you are from.",
+    "language_focus": {
+      "grammar": [
+        "kommen aus + country (dative): Ich komme aus Deutschland",
+        "Nationalities without article after sein: Ich bin Deutsch",
+        "Language names: Ich spreche Deutsch, Englisch, Spanisch",
+        "Adjective formation for nationalities: deutsch, französisch, japanisch",
+        "Preposition in + country (accusative for motion): Ich fahre nach Frankreich"
+      ],
+      "vocabulary": [
+        "Major countries in German: Deutschland, Frankreich, Spanien, China, USA",
+        "Continents: Europa, Asien, Afrika, Amerika, Australien",
+        "Languages: Deutsch, Englisch, Französisch, Arabisch, Chinesisch",
+        "Ich komme aus …, Ich wohne in …, Ich lebe in …",
+        "Capital cities: Berlin, Wien, Bern, London, Paris"
+      ],
+      "communicative_functions": [
+        "Saying which country you come from",
+        "Asking someone where they are from",
+        "Naming languages you speak",
+        "Asking which language someone speaks",
+        "Talking about where you live vs. where you are from"
+      ]
+    }
+  },
+  {
+    "id": "Meine_Wohnung",
+    "title": "Meine Wohnung",
+    "level": "A1",
+    "unit": 2,
+    "status": "coming_soon",
+    "description": "Describe where you live — your home, the rooms, and the neighbourhood.",
+    "language_focus": {
+      "grammar": [
+        "wohnen in + dative: Ich wohne in einer Wohnung",
+        "Indefinite article ein/eine in nominative and accusative",
+        "es gibt + accusative: Es gibt einen Balkon",
+        "Location prepositions with dative: in der Küche, im Wohnzimmer",
+        "Adjectives predicate: Die Wohnung ist groß/klein/schön"
+      ],
+      "vocabulary": [
+        "Rooms: Küche, Wohnzimmer, Schlafzimmer, Badezimmer, Balkon, Flur",
+        "Housing types: Wohnung, Haus, WG, Zimmer, Etage",
+        "Furniture: Sofa, Tisch, Stuhl, Bett, Schrank, Regal",
+        "Neighbourhood: Straße, Platz, Supermarkt, Park, nah/weit",
+        "Describing: modern, alt, ruhig, laut, teuer, billig, gemütlich"
+      ],
+      "communicative_functions": [
+        "Describing your home",
+        "Saying which floor you live on",
+        "Talking about what is in a room",
+        "Asking about someone's home",
+        "Saying what you like or dislike about where you live"
+      ]
+    }
+  },
+  {
+    "id": "Tagesablauf_und_trennbare_Verben",
+    "title": "Tagesablauf und trennbare Verben",
+    "level": "A1",
+    "unit": 3,
+    "status": "coming_soon",
+    "description": "Describe your daily routine using separable verbs and time expressions.",
+    "language_focus": {
+      "grammar": [
+        "Separable verbs: aufstehen, aufmachen, anrufen, einkaufen, fernsehen",
+        "Prefix splits to end of clause: Ich stehe um 7 Uhr auf",
+        "Verb position stays second even with separable verbs",
+        "Time adverbs: morgens, mittags, abends, nachts",
+        "Accusative time: jeden Tag, jeden Morgen"
+      ],
+      "vocabulary": [
+        "Morning routine: aufwachen, aufstehen, duschen, frühstücken, anziehen",
+        "Work/school day: zur Arbeit fahren, anfangen, aufhören",
+        "Evening routine: kochen, essen, fernsehen, einschlafen",
+        "Frequency: immer, oft, manchmal, selten, nie",
+        "Sequence words: zuerst, dann, danach, schließlich, am Ende"
+      ],
+      "communicative_functions": [
+        "Describing what you do in the morning, afternoon and evening",
+        "Asking someone about their daily routine",
+        "Saying how often you do something",
+        "Sequencing events in the correct order",
+        "Writing a short paragraph about a typical day"
+      ]
+    }
+  },
+  {
+    "id": "Uhrzeit_und_Termine",
+    "title": "Uhrzeit und Termine",
+    "level": "A1",
+    "unit": 3,
+    "status": "coming_soon",
+    "description": "Tell the time in both formal and informal German, and schedule appointments.",
+    "language_focus": {
+      "grammar": [
+        "Telling time formally: Es ist 14 Uhr 30",
+        "Telling time informally: halb drei, Viertel nach vier, zwanzig vor sechs",
+        "Prepositions of time: um (clock time), am (day), im (month), von … bis",
+        "Modal verb können in appointments: Kannst du um 10 Uhr?",
+        "haben + Zeit: Ich habe um 3 Uhr Zeit"
+      ],
+      "vocabulary": [
+        "Clock vocabulary: Uhr, Minute, Stunde, Viertel, halb, nach, vor",
+        "Days of the week: Montag through Sonntag",
+        "Months: Januar through Dezember",
+        "Appointment words: Termin, Verabredung, Treffen, Uhrzeit",
+        "Am Montag, nächste Woche, heute, morgen, übermorgen"
+      ],
+      "communicative_functions": [
+        "Asking and stating the time",
+        "Making an appointment",
+        "Confirming or cancelling a meeting",
+        "Saying on which day and at what time",
+        "Reading a simple timetable or schedule"
+      ]
+    }
+  },
+  {
+    "id": "Wochentage_Monate_Jahreszeiten",
+    "title": "Wochentage, Monate und Jahreszeiten",
+    "level": "A1",
+    "unit": 3,
+    "status": "coming_soon",
+    "description": "Use days, months, seasons, and dates fluently in everyday conversation.",
+    "language_focus": {
+      "grammar": [
+        "am + day (dative): am Montag, am Wochenende",
+        "im + month/season (dative): im Juli, im Sommer",
+        "Ordinal numbers for dates: am ersten Januar, am dritten März",
+        "Wann-questions: Wann hast du Geburtstag?",
+        "Year expressions: im Jahr 2024, 2024 (just the number)"
+      ],
+      "vocabulary": [
+        "Days: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag",
+        "Months: Januar, Februar … Dezember",
+        "Seasons: Frühling, Sommer, Herbst, Winter",
+        "Dates: Datum, Geburtstag, Feiertag, Wochenende",
+        "Wann ist dein Geburtstag? Mein Geburtstag ist am …"
+      ],
+      "communicative_functions": [
+        "Saying today's date",
+        "Talking about your birthday",
+        "Saying which season or month you prefer",
+        "Planning an event on a specific date",
+        "Reading and writing simple dates"
+      ]
+    }
+  },
+  {
+    "id": "Essen_und_Trinken",
+    "title": "Essen und Trinken",
+    "level": "A1",
+    "unit": 3,
+    "status": "coming_soon",
+    "description": "Order food and drinks at a restaurant, talk about food preferences, and discuss German cuisine.",
+    "language_focus": {
+      "grammar": [
+        "möchten (would like): Ich möchte einen Kaffee",
+        "Accusative after möchten: einen Tee, eine Suppe, ein Wasser",
+        "Verb schmecken: Das schmeckt gut/lecker",
+        "Verb essen/trinken conjugation (irregular: du isst, er isst)",
+        "kein/keine for negation with food: Ich esse kein Fleisch"
+      ],
+      "vocabulary": [
+        "Food: Brot, Fleisch, Fisch, Gemüse, Obst, Käse, Ei, Suppe, Salat",
+        "Drinks: Wasser, Kaffee, Tee, Saft, Bier, Wein, Milch",
+        "At the restaurant: Speisekarte, bestellen, zahlen, Rechnung, Kellner",
+        "Taste adjectives: lecker, süß, salzig, sauer, scharf, bitter",
+        "Meals: Frühstück, Mittagessen, Abendessen, Snack"
+      ],
+      "communicative_functions": [
+        "Ordering food and drinks politely",
+        "Asking for the menu and the bill",
+        "Saying what you like and dislike to eat",
+        "Expressing dietary preferences or restrictions",
+        "Giving and understanding a food recommendation"
+      ]
+    }
+  },
+  {
+    "id": "Einkaufen",
+    "title": "Einkaufen",
+    "level": "A1",
+    "unit": 3,
+    "status": "coming_soon",
+    "description": "Shop for groceries and clothes, ask about prices and sizes, and complete a basic transaction.",
+    "language_focus": {
+      "grammar": [
+        "Wie viel kostet …? / Was kostet …?",
+        "Accusative for direct objects: Ich kaufe den Pullover",
+        "dieser/diese/dieses (this): Wie viel kostet dieser Pullover?",
+        "zu + adjective: Das ist zu teuer / zu groß / zu klein",
+        "Negation with nicht: Das gefällt mir nicht"
+      ],
+      "vocabulary": [
+        "Clothing: Hemd, Hose, Kleid, Rock, Jacke, Schuhe, Pullover, Socken",
+        "Sizes and colours: Größe, Farbe, rot, blau, grün, schwarz, weiß",
+        "Shopping verbs: kaufen, suchen, anprobieren, bezahlen, kosten",
+        "Shops: Supermarkt, Bäckerei, Metzgerei, Kleidungsgeschäft, Apotheke",
+        "Payment: bar, Karte, Kasse, Wechselgeld, Quittung"
+      ],
+      "communicative_functions": [
+        "Asking for a product in a shop",
+        "Asking about the price",
+        "Saying something is too expensive, big or small",
+        "Asking for a different size or colour",
+        "Paying and understanding change"
+      ]
+    }
+  },
+  {
+    "id": "Zuhause_und_Moebelhaus",
+    "title": "Zuhause und Möbel",
+    "level": "A1",
+    "unit": 4,
+    "status": "coming_soon",
+    "description": "Describe rooms, furniture, and household items using location prepositions.",
+    "language_focus": {
+      "grammar": [
+        "Two-way prepositions with dative (location): in, an, auf, unter, über, neben, hinter, vor, zwischen",
+        "Two-way prepositions with accusative (movement): stellen, legen, hängen",
+        "wo (location) vs. wohin (direction)",
+        "es gibt + accusative: Es gibt keinen Keller",
+        "Adjective endings after definite article: der große Tisch"
+      ],
+      "vocabulary": [
+        "Rooms: Küche, Wohnzimmer, Schlafzimmer, Badezimmer, Keller, Dachboden",
+        "Furniture: Sofa, Sessel, Tisch, Stuhl, Bett, Schrank, Regal, Lampe",
+        "Household items: Kühlschrank, Herd, Waschmaschine, Spiegel, Teppich",
+        "Materials: aus Holz, aus Metall, aus Kunststoff, aus Glas",
+        "Describing: praktisch, modern, gemütlich, schön, hässlich"
+      ],
+      "communicative_functions": [
+        "Describing where things are located in a room",
+        "Saying where you put something",
+        "Asking where something is: Wo ist …?",
+        "Describing your home to someone",
+        "Giving your opinion about furniture or interior design"
+      ]
+    }
+  },
+  {
+    "id": "Farben_Formen_Materialien",
+    "title": "Farben, Formen und Materialien",
+    "level": "A1",
+    "unit": 4,
+    "status": "coming_soon",
+    "description": "Describe objects by their colour, shape, and material using basic adjective forms.",
+    "language_focus": {
+      "grammar": [
+        "Predicate adjectives (no ending): Das Auto ist rot",
+        "Adjective endings after indefinite article: ein roter Stuhl",
+        "Adjective endings after definite article: der rote Stuhl",
+        "Was für ein …? — What kind of …?",
+        "aus + dative for material: aus Holz, aus Leder"
+      ],
+      "vocabulary": [
+        "Colours: rot, blau, grün, gelb, orange, schwarz, weiß, grau, braun, lila, rosa",
+        "Shapes: rund, eckig, oval, quadratisch, rechteckig, dreieckig",
+        "Materials: Holz, Metall, Glas, Kunststoff, Leder, Stoff, Stein",
+        "Sizes: groß, klein, lang, kurz, breit, schmal, dick, dünn",
+        "Describing objects: Was ist das? Das ist ein … aus …, es ist …"
+      ],
+      "communicative_functions": [
+        "Describing an object in detail",
+        "Asking what something is made of",
+        "Identifying an object by its properties",
+        "Playing description guessing games",
+        "Filling out simple product descriptions"
+      ]
+    }
+  },
+  {
+    "id": "Wetter_und_Jahreszeiten",
+    "title": "Wetter und Jahreszeiten",
+    "level": "A1",
+    "unit": 4,
+    "status": "coming_soon",
+    "description": "Describe the weather, talk about seasons, and express how weather affects your plans.",
+    "language_focus": {
+      "grammar": [
+        "Impersonal es: Es regnet, es schneit, es ist kalt/warm/sonnig",
+        "Wie ist das Wetter? — asking about weather",
+        "wenn-clauses (simple): Wenn es regnet, bleibe ich zuhause",
+        "Modal wollen for weather-dependent plans: Ich will …, aber es regnet",
+        "Comparative: Es ist heute wärmer als gestern"
+      ],
+      "vocabulary": [
+        "Weather: Regen, Schnee, Sonne, Wind, Wolke, Nebel, Eis, Gewitter",
+        "Weather adjectives: sonnig, bewölkt, windig, regnerisch, heiß, kalt, warm, kühl",
+        "Temperature: Grad, Temperatur, Thermometer, minus",
+        "Seasons: Frühling, Sommer, Herbst, Winter + typical activities",
+        "Clothing for weather: Mantel, Regenjacke, Mütze, Handschuhe, Sonnenbille"
+      ],
+      "communicative_functions": [
+        "Describing current weather",
+        "Asking about the weather forecast",
+        "Saying what you like to do in each season",
+        "Talking about weather as small talk",
+        "Adjusting plans based on weather"
+      ]
+    }
+  },
+  {
+    "id": "Verkehr_und_Wegbeschreibung",
+    "title": "Verkehr und Wegbeschreibung",
+    "level": "A1",
+    "unit": 4,
+    "status": "coming_soon",
+    "description": "Ask for and give directions, use public transport, and buy tickets.",
+    "language_focus": {
+      "grammar": [
+        "Imperative for directions: Gehen Sie geradeaus! Biegen Sie links ab!",
+        "fahren with transport: Ich fahre mit dem Bus / der U-Bahn / dem Zug",
+        "Dative after mit: mit dem Auto, mit der Straßenbahn",
+        "wohin-questions: Wohin fährst du?",
+        "nach + city (no article): Ich fahre nach Berlin"
+      ],
+      "vocabulary": [
+        "Directions: links, rechts, geradeaus, abbiegen, überqueren, bis zur Kreuzung",
+        "Landmarks: Ampel, Kreuzung, Brücke, Bahnhof, Haltestelle, Ecke",
+        "Transport: Bus, Bahn, U-Bahn, Straßenbahn, Taxi, Fahrrad, zu Fuß",
+        "Tickets: Fahrkarte, Ticket, einfach, hin und zurück, Gleis, Abfahrt, Ankunft",
+        "Wo ist …? Wie komme ich zum/zur …?"
+      ],
+      "communicative_functions": [
+        "Asking how to get somewhere",
+        "Giving step-by-step directions",
+        "Asking which transport to take",
+        "Buying a train or bus ticket",
+        "Understanding departure and arrival times"
+      ]
+    }
+  },
+  {
+    "id": "Gesundheit_und_Koerper",
+    "title": "Gesundheit und Körper",
+    "level": "A1",
+    "unit": 4,
+    "status": "coming_soon",
+    "description": "Name body parts, describe how you feel, and communicate basic health problems.",
+    "language_focus": {
+      "grammar": [
+        "Mir geht es … (dative with gehen): Mir geht es nicht gut",
+        "wehtun (to hurt): Mein Kopf tut weh / Mir tut der Bauch weh",
+        "haben + noun for symptoms: Ich habe Fieber / Husten / Schnupfen",
+        "müssen for medical advice: Sie müssen viel trinken",
+        "Expressing degree: sehr, ein bisschen, stark, leicht"
+      ],
+      "vocabulary": [
+        "Body parts: Kopf, Hals, Bauch, Rücken, Arm, Bein, Hand, Fuß, Auge, Ohr",
+        "Symptoms: Fieber, Husten, Schnupfen, Schmerzen, Übelkeit, Müdigkeit",
+        "At the doctor: Arzt, Rezept, Tablette, Medikament, Apotheke, krank, gesund",
+        "Verbs: wehtun, fühlen, schmerzen, husten, ruhen, erholen",
+        "Wie geht es Ihnen? — formal; Wie geht es dir? — informal"
+      ],
+      "communicative_functions": [
+        "Saying you feel ill or well",
+        "Describing where it hurts",
+        "Making a doctor's appointment",
+        "Understanding simple medical instructions",
+        "Buying medicine at a pharmacy"
+      ]
+    }
+  },
+  {
+    "id": "Nomen_und_Artikel",
+    "title": "Nomen und Artikel",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Understand the three German genders, definite and indefinite articles, and plural forms.",
+    "language_focus": {
+      "grammar": [
+        "Three genders: der (masc.), die (fem.), das (neut.)",
+        "Definite articles: der, die, das, die (plural)",
+        "Indefinite articles: ein, eine, ein (no plural)",
+        "Negation articles: kein, keine, kein, keine",
+        "Common plural patterns: -e, -er, -en, -s, umlaut, no change"
+      ],
+      "vocabulary": [
+        "Noun gender tips: -ung → die, -heit → die, -er (agent) → der, -chen → das",
+        "Common nouns by gender category",
+        "Irregular plurals that must be memorised",
+        "Compound nouns: last word determines gender",
+        "Noun capitalisation rule in German"
+      ],
+      "communicative_functions": [
+        "Using the correct article when naming objects",
+        "Forming and using plural nouns",
+        "Saying there is / there isn't something (es gibt)",
+        "Negating noun phrases with kein",
+        "Reading and understanding noun phrases in texts"
+      ]
+    }
+  },
+  {
+    "id": "Nominativ_und_Akkusativ",
+    "title": "Nominativ und Akkusativ",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Use the nominative and accusative cases correctly for subjects and direct objects.",
+    "language_focus": {
+      "grammar": [
+        "Nominative — the subject: Der Mann kauft Brot",
+        "Accusative — the direct object: Ich sehe den Mann",
+        "Article changes accusative masc. only: der → den, ein → einen",
+        "Accusative pronouns: mich, dich, ihn, sie, es, uns, euch, sie",
+        "Accusative prepositions: durch, für, gegen, ohne, um"
+      ],
+      "vocabulary": [
+        "Action verbs that take accusative: kaufen, sehen, haben, brauchen, nehmen",
+        "Wer? (nominative) vs. Wen? (accusative)",
+        "Common accusative preposition phrases: für mich, ohne dich, um das Haus",
+        "Demonstrative: diesen (masc. acc.), diese, dieses",
+        "Possessives in accusative: meinen, deinen, seinen"
+      ],
+      "communicative_functions": [
+        "Forming sentences with subject and direct object",
+        "Asking who does something vs. who/what is affected",
+        "Using für to say what something is for",
+        "Saying you don't have something: Ich habe keinen …",
+        "Describing actions involving two participants"
+      ]
+    }
+  },
+  {
+    "id": "Dativ",
+    "title": "Der Dativ — Indirekte Objekte",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Learn the dative case for indirect objects and understand who receives the action in a sentence.",
+    "language_focus": {
+      "grammar": [
+        "Dative — the indirect object: Ich gebe dem Mann das Buch",
+        "Dative article changes: der → dem, die → der, das → dem, die (pl.) → den",
+        "Indefinite article dative: einem, einer, einem",
+        "Dative pronouns: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen",
+        "Verbs that always take dative: geben, schreiben, zeigen, helfen, danken, gefallen",
+        "Word order with two objects: dative (indirect) before accusative (direct)"
+      ],
+      "vocabulary": [
+        "Giving verbs: geben, schenken, schicken, zeigen, erklären, empfehlen",
+        "Dative fixed expressions: Wie geht es dir/Ihnen?, Das gefällt mir, Das schmeckt mir",
+        "Wem? — asking for the dative: Wem gibst du das Buch?",
+        "Common dative phrases: Danke dir / Danke Ihnen, Das tut mir leid",
+        "Letter/message recipients: Ich schreibe meiner Mutter einen Brief"
+      ],
+      "communicative_functions": [
+        "Saying who you are giving, showing, or sending something to",
+        "Saying something pleases you or tastes good to you",
+        "Asking who benefits from an action (Wem?)",
+        "Writing a short note to someone using dative",
+        "Understanding indirect object patterns in everyday speech"
+      ]
+    }
+  },
+  {
+    "id": "Verben_Praesens",
+    "title": "Verben im Präsens",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Conjugate regular and common irregular verbs in the present tense across all persons.",
+    "language_focus": {
+      "grammar": [
+        "Regular verb endings: -e, -st, -t, -en, -t, -en",
+        "Stem-vowel changing verbs: fahren (fährst), lesen (liest), geben (gibst)",
+        "Irregular verbs: sein, haben, werden",
+        "Verb position: always second element in main clause (V2 rule)",
+        "Inverted word order after adverbs: Heute fahre ich …"
+      ],
+      "vocabulary": [
+        "High-frequency regular verbs: machen, kaufen, wohnen, lernen, spielen, arbeiten",
+        "Irregular verbs: sein, haben, gehen, kommen, fahren, essen, trinken, lesen, sprechen",
+        "Reflexive verbs: sich waschen, sich freuen, sich vorstellen",
+        "Verb + infinitive patterns: gehen + inf., fahren + inf.",
+        "Verb + preposition phrases: warten auf, denken an"
+      ],
+      "communicative_functions": [
+        "Talking about current actions and states",
+        "Describing habits and routines",
+        "Making statements about yourself and others",
+        "Asking questions about what someone does",
+        "Understanding present-tense texts and dialogues"
+      ]
+    }
+  },
+  {
+    "id": "Perfekt",
+    "title": "Das Perfekt — Vergangenheit",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Talk about past events using the Perfekt tense — the most common way to express the past in spoken German.",
+    "language_focus": {
+      "grammar": [
+        "Perfekt structure: haben/sein (position 2) + past participle (end of clause)",
+        "Regular past participles: ge- + stem + -t: kaufen → gekauft, machen → gemacht",
+        "Irregular past participles: essen → gegessen, schreiben → geschrieben, fahren → gefahren",
+        "Haben vs. sein as auxiliary: most verbs take haben; motion/change-of-state verbs take sein",
+        "Sein-verbs: gehen → ist gegangen, kommen → ist gekommen, fahren → ist gefahren",
+        "Separable verb participles: aufgestanden, eingekauft, angerufen"
+      ],
+      "vocabulary": [
+        "Time expressions for past: gestern, vorgestern, letzte Woche, letzten Monat, vor zwei Tagen",
+        "High-frequency haben-verbs: kaufen, essen, trinken, machen, arbeiten, lernen, sehen",
+        "High-frequency sein-verbs: gehen, kommen, fahren, reisen, aufstehen, einschlafen",
+        "Question in Perfekt: Was hast du gestern gemacht? Wo bist du gewesen?",
+        "Antworten: Ich habe … gegessen / Ich bin … gefahren"
+      ],
+      "communicative_functions": [
+        "Narrating what you did yesterday or last week",
+        "Asking someone what they did",
+        "Writing a short diary entry or postcard about past events",
+        "Telling a simple story in the past",
+        "Understanding spoken accounts of past events"
+      ]
+    }
+  },
+  {
+    "id": "Modalverben",
+    "title": "Modalverben",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Use modal verbs to express ability, permission, obligation, and wishes.",
+    "language_focus": {
+      "grammar": [
+        "Six modals: können, müssen, wollen, dürfen, sollen, mögen/möchten",
+        "Modal conjugation pattern (no -st in 1st/3rd sg.): ich kann, er kann",
+        "Infinitive at end of clause: Ich kann Deutsch sprechen",
+        "Negation: Ich kann nicht …, Ich darf nicht …, Ich muss nicht …",
+        "möchten as polite wish: Ich möchte einen Kaffee"
+      ],
+      "vocabulary": [
+        "können — ability: Kannst du schwimmen?",
+        "müssen — necessity: Ich muss jetzt gehen",
+        "wollen — strong wish: Ich will nach Deutschland reisen",
+        "dürfen — permission: Darf ich …? — May I …?",
+        "sollen — instruction/expectation: Du sollst pünktlich sein",
+        "möchten — polite wish: Wir möchten bitte zahlen"
+      ],
+      "communicative_functions": [
+        "Saying what you can or cannot do",
+        "Asking for and giving permission",
+        "Expressing obligation or necessity",
+        "Making polite requests",
+        "Talking about wishes and plans"
+      ]
+    }
+  },
+  {
+    "id": "Verneinung",
+    "title": "Verneinung — nicht und kein",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Master German negation with nicht and kein/keine in all common contexts.",
+    "language_focus": {
+      "grammar": [
+        "nicht negates verbs, adjectives, adverbs: Ich schlafe nicht",
+        "kein/keine negates nouns with indefinite article or no article: Ich habe keine Zeit",
+        "Position of nicht: usually before what is negated, or at clause end",
+        "nicht vor predicate adjective: Das ist nicht schön",
+        "kein declines like ein: keinen, keine, kein"
+      ],
+      "vocabulary": [
+        "Contrast pairs: schön/nicht schön, gut/nicht gut",
+        "Common nicht phrases: nicht mehr (no longer), noch nicht (not yet), nicht so (not so)",
+        "Common kein phrases: kein Problem, keine Ahnung, kein Geld",
+        "Doch — contradicting a negative: Doch, ich komme!",
+        "nein vs. nicht vs. kein — knowing which to use"
+      ],
+      "communicative_functions": [
+        "Saying you don't do something",
+        "Saying you don't have something",
+        "Contradicting a negative statement with doch",
+        "Saying something is not the case",
+        "Writing negative sentences correctly"
+      ]
+    }
+  },
+  {
+    "id": "Komparativ_und_Superlativ",
+    "title": "Komparativ und Superlativ",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Compare people, places, and things using comparative and superlative adjective and adverb forms.",
+    "language_focus": {
+      "grammar": [
+        "Comparative: adjective + -er: schnell → schneller, billig → billiger",
+        "Superlative predicate: am + adjective + -sten: am schnellsten, am billigsten",
+        "Umlaut in common comparatives: groß → größer, alt → älter, jung → jünger",
+        "Irregular forms: gut → besser → am besten; viel → mehr → am meisten; gern → lieber → am liebsten",
+        "Comparative with als (than): Berlin ist größer als München",
+        "Equality with so … wie: Ich bin so alt wie du"
+      ],
+      "vocabulary": [
+        "Common adjectives with comparatives: groß/klein, alt/jung, teuer/billig, schnell/langsam, gut/schlecht",
+        "Comparison sentences: … ist größer/kleiner/besser als …",
+        "Preference expressions: lieber, am liebsten, besser, am besten",
+        "Superlative in context: Das ist das beste Restaurant. Er ist der älteste.",
+        "Welcher ist …er? Which is …er? — asking for comparison"
+      ],
+      "communicative_functions": [
+        "Comparing two or more things",
+        "Saying something is the best, biggest, cheapest",
+        "Expressing preferences using lieber and am liebsten",
+        "Asking which option is better",
+        "Writing or saying simple product comparisons"
+      ]
+    }
+  },
+  {
+    "id": "Wortstellung_und_Fragen",
+    "title": "Wortstellung und Fragen",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Build correct German sentences and ask all types of questions using the V2 rule and W-words.",
+    "language_focus": {
+      "grammar": [
+        "V2 rule: verb always second in main clause",
+        "Subject-verb inversion after fronted element: Heute gehe ich …",
+        "Yes/no questions (verb first): Kommst du?",
+        "W-questions: Wer, Was, Wo, Wohin, Woher, Wann, Warum, Wie, Wie viel, Wie lange",
+        "Question with modal: Kann ich …? Darf ich …?"
+      ],
+      "vocabulary": [
+        "All W-question words with meanings and example sentences",
+        "Answer patterns for each W-word",
+        "Sentence connectors: und, aber, oder, denn",
+        "Word order with time-manner-place: Ich fahre morgen mit dem Bus nach Berlin",
+        "Inversion triggers: dann, danach, deshalb, trotzdem"
+      ],
+      "communicative_functions": [
+        "Forming simple and inverted statements",
+        "Asking for information using W-questions",
+        "Asking yes/no questions",
+        "Understanding question-answer exchanges",
+        "Writing a short questionnaire or interview"
+      ]
+    }
+  },
+  {
+    "id": "Possessivpronomen_und_Personalpronomen",
+    "title": "Possessiv- und Personalpronomen",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Use personal and possessive pronouns correctly in nominative and accusative.",
+    "language_focus": {
+      "grammar": [
+        "Personal pronouns nominative: ich, du, er, sie, es, wir, ihr, sie, Sie",
+        "Personal pronouns accusative: mich, dich, ihn, sie, es, uns, euch, sie, Sie",
+        "Possessive adjectives: mein, dein, sein, ihr, unser, euer, ihr, Ihr",
+        "Possessives decline like ein/kein: meinen, meine, mein",
+        "Formal Sie vs informal du — when and how to use each"
+      ],
+      "vocabulary": [
+        "Pronoun substitution: Der Mann → Er; Die Frau → Sie",
+        "Possessive with body parts: mein Kopf, deine Hand",
+        "Possessive with family: mein Bruder, ihre Mutter",
+        "Pronoun agreement with noun gender: Das Buch → Es",
+        "Common pronoun errors to avoid"
+      ],
+      "communicative_functions": [
+        "Avoiding repetition by replacing nouns with pronouns",
+        "Saying what belongs to whom",
+        "Talking formally vs. informally",
+        "Referring to people and objects already mentioned",
+        "Writing a short paragraph about someone"
+      ]
+    }
+  },
+  {
+    "id": "Praepositionen",
+    "title": "Präpositionen",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Learn the most common German prepositions with accusative, dative, and two-way usage.",
+    "language_focus": {
+      "grammar": [
+        "Accusative prepositions: durch, für, gegen, ohne, um",
+        "Dative prepositions: aus, bei, mit, nach, seit, von, zu, gegenüber",
+        "Two-way prepositions: in, an, auf, unter, über, neben, hinter, vor, zwischen",
+        "Contractions: im, am, zum, zur, vom, beim",
+        "seit + present tense for ongoing situations: Ich lerne seit 6 Monaten Deutsch"
+      ],
+      "vocabulary": [
+        "Location: in der Stadt, auf dem Tisch, an der Wand, neben dem Fenster",
+        "Direction: in die Stadt, auf den Tisch, an die Wand",
+        "Time: seit, für, um, am, im, von … bis, nach, vor",
+        "Common prepositional phrases: mit dem Bus, zu Fuß, bei der Arbeit, zu Hause",
+        "Preposition + article contractions table"
+      ],
+      "communicative_functions": [
+        "Describing where things are",
+        "Saying where you are going",
+        "Talking about transport",
+        "Expressing duration with seit",
+        "Using fixed prepositional expressions naturally"
+      ]
+    }
+  },
+  {
+    "id": "Konjunktionen",
+    "title": "Konjunktionen",
+    "level": "A1",
+    "unit": 5,
+    "status": "coming_soon",
+    "description": "Connect sentences using coordinating and basic subordinating conjunctions.",
+    "language_focus": {
+      "grammar": [
+        "Coordinating conjunctions (no word order change): und, oder, aber, denn, sondern",
+        "Subordinating conjunctions (verb to end): weil, dass, wenn, obwohl",
+        "weil vs. denn — both mean 'because' but different word order",
+        "dass-clauses: Ich denke, dass er kommt",
+        "wenn for condition/time: Wenn ich Zeit habe, lerne ich Deutsch"
+      ],
+      "vocabulary": [
+        "und — and; connecting similar ideas",
+        "aber — but; contrasting ideas",
+        "oder — or; offering alternatives",
+        "denn — because (coordinating, no inversion)",
+        "weil — because (subordinating, verb to end)",
+        "dass — that; wenn — when/if"
+      ],
+      "communicative_functions": [
+        "Giving reasons using weil and denn",
+        "Contrasting two ideas with aber",
+        "Offering alternatives with oder",
+        "Reporting what someone said using dass",
+        "Expressing conditions with wenn"
+      ]
+    }
+  },
+  {
+    "id": "Imperativ",
+    "title": "Der Imperativ",
+    "level": "A1",
+    "unit": 6,
+    "status": "coming_soon",
+    "description": "Give instructions, make requests, and issue invitations using the imperative mood in du, ihr, and Sie forms.",
+    "language_focus": {
+      "grammar": [
+        "du-imperative: verb stem only (drop -en, drop -st): Geh! Kauf! Komm!",
+        "ihr-imperative: same as present tense ihr-form: Geht! Kauft! Kommt!",
+        "Sie-imperative: infinitive + Sie: Gehen Sie! Kaufen Sie! Kommen Sie!",
+        "Irregular du-imperatives: sein → Sei!, haben → Hab!, werden → Werde!",
+        "Stem-vowel change verbs keep the change in du: lesen → Lies!, geben → Gib!",
+        "Separable verbs: Steh auf! Ruf an! Mach auf!"
+      ],
+      "vocabulary": [
+        "Polite imperative softeners: bitte, doch, mal — Komm doch mal! Bitte helfen Sie mir!",
+        "Instructions: Geh geradeaus! Bieg links ab! Hör zu! Schreib das auf!",
+        "Cooking/recipes: Schneid die Zwiebeln! Koche das Wasser! Gib Salz dazu!",
+        "Classroom instructions: Öffnet die Bücher! Hört zu! Wiederholt bitte!",
+        "Encouraging expressions: Mach weiter! Keine Angst! Versuch es mal!"
+      ],
+      "communicative_functions": [
+        "Giving directions step by step",
+        "Making polite requests",
+        "Giving instructions in a recipe or guide",
+        "Issuing friendly invitations",
+        "Responding appropriately to instructions you receive"
+      ]
+    }
+  },
+  {
+    "id": "Plaene_und_Einladungen",
+    "title": "Pläne und Einladungen",
+    "level": "A1",
+    "unit": 6,
+    "status": "coming_soon",
+    "description": "Make, accept, and decline invitations, and discuss future plans using present tense.",
+    "language_focus": {
+      "grammar": [
+        "Future with present tense + time adverb: Ich komme morgen",
+        "werden for future (introduction): Ich werde … machen",
+        "Modal wollen for intention: Ich will ins Kino gehen",
+        "Hast du Lust …? / Hast du Zeit …? — inviting",
+        "Accepting: Ja, gerne! Super! — Declining: Leider nicht, Ich kann leider nicht"
+      ],
+      "vocabulary": [
+        "Invitation phrases: Ich lade dich ein, Kommst du mit?, Hast du Lust?",
+        "Activities: ins Kino gehen, essen gehen, Sport machen, spazieren gehen",
+        "Responses: Ja, das klingt toll! / Leider habe ich keine Zeit / Vielleicht",
+        "Time expressions: am Wochenende, nächste Woche, morgen Abend",
+        "Party vocabulary: Geburtstag, Party, feiern, Gast, Einladung"
+      ],
+      "communicative_functions": [
+        "Inviting someone to an event",
+        "Accepting an invitation enthusiastically",
+        "Declining politely with a reason",
+        "Suggesting an alternative time",
+        "Writing a short informal invitation"
+      ]
+    }
+  },
+  {
+    "id": "Hobbys_und_Freizeit",
+    "title": "Hobbys und Freizeit",
+    "level": "A1",
+    "unit": 6,
+    "status": "coming_soon",
+    "description": "Talk about what you enjoy doing in your free time and ask others about their hobbies.",
+    "language_focus": {
+      "grammar": [
+        "gern + verb for liking: Ich spiele gern Fußball",
+        "nicht gern for disliking: Ich lese nicht gern",
+        "lieber for preference: Ich spiele lieber Tennis",
+        "am liebsten for favourite: Am liebsten schwimme ich",
+        "Verb spielen with instruments (kein Artikel): Ich spiele Gitarre"
+      ],
+      "vocabulary": [
+        "Sports: Fußball, Tennis, Schwimmen, Radfahren, Joggen, Turnen",
+        "Arts & music: Musik hören, singen, Gitarre spielen, malen, tanzen",
+        "Media & leisure: lesen, fernsehen, ins Kino gehen, reisen, fotografieren",
+        "Frequency: jeden Tag, einmal pro Woche, am Wochenende, selten",
+        "Was machst du in deiner Freizeit? Wie verbringst du deine Freizeit?"
+      ],
+      "communicative_functions": [
+        "Saying what hobbies you have",
+        "Expressing how much you like or dislike an activity",
+        "Asking someone about their hobbies",
+        "Comparing preferences",
+        "Suggesting a shared activity"
+      ]
+    }
+  },
+  {
+    "id": "Im_Buero_und_Technologie",
+    "title": "Im Büro und Technologie",
+    "level": "A1",
+    "unit": 6,
+    "status": "coming_soon",
+    "description": "Handle basic work communication — phone calls, emails, and simple office situations.",
+    "language_focus": {
+      "grammar": [
+        "Modal können for requests: Können Sie … bitte …?",
+        "Formal Sie throughout (office setting)",
+        "Verbs: anrufen (separable), schreiben an, mailen, faxen",
+        "Indirect questions: Können Sie mir sagen, wann …?",
+        "Bitte + infinitive for polite requests"
+      ],
+      "vocabulary": [
+        "Office items: Computer, Drucker, Tastatur, Bildschirm, Maus, Telefon, Stift",
+        "Digital: E-Mail, Passwort, Datei, App, Internet, WLAN, laden",
+        "Phone calls: Guten Tag, hier spricht …, Ich verbinde Sie, Auf Wiederhören",
+        "Email phrases: Sehr geehrte Damen und Herren, Mit freundlichen Grüßen",
+        "Ich brauche …, Haben Sie …?, Können Sie mir helfen?"
+      ],
+      "communicative_functions": [
+        "Making and receiving a phone call",
+        "Writing a simple formal email",
+        "Asking for help with a task",
+        "Saying you will call back",
+        "Leaving a simple voicemail"
+      ]
+    }
+  },
+  {
+    "id": "Schreiben_Postkarte_Formular",
+    "title": "Schreiben — Postkarte, SMS und Formular",
+    "level": "A1",
+    "unit": 6,
+    "status": "coming_soon",
+    "description": "Write short texts — postcards, SMS messages, and fill in registration forms.",
+    "language_focus": {
+      "grammar": [
+        "Informal written German: dropped subject pronoun in SMS",
+        "Salutations: Liebe/Lieber vs. Sehr geehrte/r",
+        "Sign-offs: Viele Grüße, Liebe Grüße, Bis bald, Tschüss",
+        "Filling in forms: Name, Vorname, Adresse, Datum, Unterschrift",
+        "Abbreviations: Str. (Straße), Tel., geb. (geboren), PLZ (Postleitzahl)"
+      ],
+      "vocabulary": [
+        "Postcard phrases: Ich bin gerade in …, Das Wetter ist …, Ich vermisse dich",
+        "SMS phrases: Kurz und prägnant — Bist du zu Hause? Komme später.",
+        "Form fields: Geburtsdatum, Staatsangehörigkeit, Wohnort, Beruf",
+        "Writing conventions: capital nouns, comma before dass/weil",
+        "Holiday vocabulary: Urlaub, Strand, Berge, Hotel, Sehenswürdigkeiten"
+      ],
+      "communicative_functions": [
+        "Writing a postcard from holiday",
+        "Sending a short friendly SMS",
+        "Filling in a hotel or registration form",
+        "Writing a simple note or reminder",
+        "Understanding written notices and signs"
+      ]
+    }
   }
 ]

@@ -1,0 +1,68 @@
+Thomas | und | Sara | sind | Studenten | an | der | Universität Hamburg.
+Thomas | and | Sara | are | students | at | the | University Hamburg.
+
+Thomas | ist | zweiundzwanzig Jahre alt. | Er | kommt | aus | Dresden | und | studiert | Informatik.
+Thomas | is | twenty-two years old. | He | comes | from | Dresden | and | studies | informatics.
+
+Sara | ist | neu | an | der | Uni. | Sie | heißt | Sara Kim | und | ist | vierundzwanzig Jahre alt.
+Sara | is | new | at | the | uni. | She | is called | Sara Kim | and | is | twenty-four years old.
+
+Sara | kommt | aus | Südkorea, | aber | sie | wohnt | jetzt | in | Hamburg.
+Sara | comes | from | South Korea, | but | she | dwells | now | in | Hamburg.
+
+„Hallo! | Ich | heiße | Thomas. | Ich | komme | aus | Dresden. | Und | du?"
+"Hello! | I | am called | Thomas. | I | come | from | Dresden. | And | you?"
+
+„Hallo! | Ich | bin | Sara. | Ich | komme | aus | Seoul. | Ich | studiere | Medizin."
+"Hello! | I | am | Sara. | I | come | from | Seoul. | I | study | medicine."
+
+„Bist | du | Koreanerin?", | fragt | Thomas.
+"Are | you | a Korean?", | asks | Thomas.
+
+„Ja, | ich | bin | Koreanerin. | Und | du? | Bist | du | Hamburger?"
+"Yes, | I | am | a Korean. | And | you? | Are | you | a Hamburger?"
+
+„Nein, | ich | komme | aus | Dresden. | Aber | Hamburg | ist | sehr | schön!", | antwortet | Thomas.
+"No, | I | come | from | Dresden. | But | Hamburg | is | very | beautiful!", | answers | Thomas.
+
+„Wie | alt | bist | du, | Thomas?", | fragt | Sara.
+"How | old | are | you, | Thomas?", | asks | Sara.
+
+„Ich | bin | zweiundzwanzig. | Und | du?", | antwortet | Thomas.
+"I | am | twenty-two. | And | you?", | answers | Thomas.
+
+„Ich | bin | vierundzwanzig Jahre alt.", | sagt | Sara.
+"I | am | twenty-four years old.", | says | Sara.
+
+Dann | kommt | ein | anderer | Student. | Er | heißt | Miguel.
+Then | comes | a | different | student. | He | is called | Miguel.
+
+Miguel | ist | Spanier. | Er | kommt | aus | Madrid | und | studiert | Wirtschaft.
+Miguel | is | a Spaniard. | He | comes | from | Madrid | and | studies | economics.
+
+Er | ist | sechsundzwanzig Jahre alt | und | spricht | drei | Sprachen.
+He | is | twenty-six years old | and | speaks | three | languages.
+
+„Hallo! | Ich | bin | Miguel. | Ich | spreche | Spanisch, | Deutsch | und | auch | ein | bisschen | Englisch."
+"Hello! | I | am | Miguel. | I | speak | Spanish, | German | and | also | a | little-bit | English."
+
+„Sprichst | du | auch | Französisch?", | fragt | Thomas.
+"Speak | you | also | French?", | asks | Thomas.
+
+„Nein, | ich | spreche | kein | Französisch. | Aber | mein | Deutsch | ist | gut!", | sagt | Miguel.
+"No, | I | speak | no | French. | But | my | German | is | good!", | says | Miguel.
+
+„Woher | kommst | du, | Miguel?", | fragt | Sara.
+"From-where | come | you, | Miguel?", | asks | Sara.
+
+„Ich | komme | aus | Madrid. | Das | ist | die | Hauptstadt | von | Spanien.", | antwortet | Miguel.
+"I | come | from | Madrid. | That | is | the | capital-city | of | Spain.", | answers | Miguel.
+
+Thomas, | Sara | und | Miguel | sind | jetzt | Freunde.
+Thomas, | Sara | and | Miguel | are | now | friends.
+
+Sie | kommen | aus | drei | Ländern: | Deutschland, | Südkorea | und | Spanien.
+They | come | from | three | countries: | Germany, | South Korea | and | Spain.
+
+Alle | drei | studieren | in | Hamburg | und | sprechen | jeden | Tag | Deutsch.
+All | three | study | in | Hamburg | and | speak | every | day | German.

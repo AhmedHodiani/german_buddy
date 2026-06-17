@@ -1,0 +1,112 @@
+1
+Studenten — the plural of Student. German plurals are unpredictable and must be memorised per word; this one simply adds -en. Notice the capital S — all nouns are capitalised in German, without exception.
+
+an der Universität — an means "at" for institutions. der Universität is dative feminine: the preposition an triggers dative when expressing location (where something is), so die Universität becomes der Universität. You will learn this pattern in detail in the Präpositionen lesson.
+
+2
+Thomas ist zweiundzwanzig Jahre alt — the standard formula for age in German: sein + number + Jahre alt. Jahre alt literally means "years old." Germans never say Ich habe 22 Jahre (that is Spanish/Italian thinking); they always use sein: Ich bin … Jahre alt.
+
+Numbers above twenty are built back-to-front compared to English: zweiundzwanzig = two-and-twenty. This pattern continues all the way to 99: dreiundvierzig (43), siebenundfünfzig (57).
+
+kommt aus — the fixed phrase for origin. aus means "from/out of" and always takes the dative case. For countries, city names, and most place names you use kommen aus: Er kommt aus Dresden, Sie kommt aus Südkorea.
+
+studiert Informatik — studieren is a regular verb. Notice that Informatik (computer science) takes no article here. In German, subjects of study, professions after sein, and languages all drop the article.
+
+3
+heißen — "to be called." The third-person singular is heißt: Sie heißt Sara. In line 5 you will see the first-person form: ich heiße. The conjugation is slightly irregular because of the ß/ss spelling, but the endings are standard: ich heiße, du heißt, er/sie heißt.
+
+neu an der Uni — neu (new) is a predicate adjective here (after ist), so it takes no ending. Compare: Das ist ein neuer Student (adjective before a noun, takes an ending).
+
+4
+aber — a coordinating conjunction meaning "but." It connects two main clauses without changing word order: Sara kommt aus Südkorea, aber sie wohnt in Hamburg. The verb stays in second position in both clauses.
+
+wohnen vs. leben — wohnen means to reside at a specific address. leben means to live in the broader sense. Germans use wohnen for where you live: Ich wohne in Hamburg. Use leben for broader life statements: Ich lebe für die Musik.
+
+5
+Ich heiße Thomas — first-person form of heißen. This is the most natural way to introduce your name in German. Ich bin Thomas is also correct but slightly less idiomatic for a first introduction; Ich heiße is what you will hear most often.
+
+Und du? — a very common conversation bounce. By adding Und du? you invite the other person to answer the same question without repeating the full sentence. You will hear this constantly in real conversations.
+
+6
+Ich bin Sara — using sein (to be) for your name is equally valid alongside heißen. Both Ich heiße Sara and Ich bin Sara are natural in speech.
+
+studiere Medizin — Medizin (medicine) takes no article as a field of study, just like Informatik on line 2. This is a consistent rule: studieren + subject, arbeiten als + profession, sprechen + language — none take an article.
+
+7
+Bist du Koreanerin? — a yes/no question. In German, yes/no questions are formed by putting the verb first: Bist du …? instead of the statement Du bist … This is the same inversion you saw after dialogue tags in Anna kauft Brot (fragt er, antwortet sie).
+
+Koreanerin — nationalities follow the same -in suffix rule as professions: Korean (male) → Koreaner, Korean (female) → Koreanerin. Other examples: Spanier/Spanierin, Franzose/Französin, Japaner/Japanerin.
+
+8
+Und du? Bist du Hamburger? — a Hamburger is literally "a person from Hamburg." German city demonyms are formed by adding -er to the city name: Berliner, Münchner, Dresdner, Hamburger. They are always masculine; the female form adds -in: Hamburgerin.
+
+ich bin Koreanerin — no article before a nationality used as a predicate noun after sein. This mirrors the rule for professions: Ich bin Ärztin, Er ist Lehrer, Sie ist Koreanerin.
+
+9
+sehr schön — sehr (very) intensifies the adjective schön (beautiful/lovely). schön is used for places, people, and things. It is one of the most versatile positive adjectives in German.
+
+antwortet Thomas — after quoted speech, German inverts the verb and subject: antwortet Thomas, not Thomas antwortet. The verb always comes directly after the closing quotation mark. You see this pattern throughout this story: fragt Thomas, sagt Sara, antwortet Miguel.
+
+10
+Wie alt bist du? — the standard way to ask someone's age. Wie (how) + alt (old) + bist du (are you). Note the inversion: bist du rather than du bist, because Wie alt occupies position 1 and the verb must stay in position 2 (the V2 rule).
+
+fragt Sara — another post-dialogue inversion. Notice that the subject (Sara) follows the verb (fragt) because the quoted sentence already filled the first position.
+
+11
+Ich bin zweiundzwanzig — dropping Jahre alt after giving an age is natural in conversation, especially as a response. In a full statement you would say Ich bin zweiundzwanzig Jahre alt; in a quick back-and-forth, just the number is normal.
+
+12
+vierundzwanzig Jahre alt — twenty-four years old. The number pattern: vier (4) + und (and) + zwanzig (20). German builds compound numbers with the smaller unit first, joined by und, then the larger unit: sechzehn (16), einunddreißig (31), fünfundachtzig (85).
+
+13
+ein anderer Student — anderer (other/different) is an adjective here. Because there is no definite article in front of it, the adjective must carry the gender signal itself: ein anderer (masculine nominative). This is called the strong declension and will be covered in detail in later grammar lessons.
+
+Er heißt Miguel — third-person heißen. Compare the full conjugation so far in this story: ich heiße (L5), sie heißt (L3), er heißt (L13). The pattern is the standard -e / -t / -t for ich / er-sie-es.
+
+14
+Spanier — a nationality noun used without an article after ist: Er ist Spanier. Male nationality nouns typically end in -er: Spanier, Franzose → no, Franzose is an exception. But Spanier, Koreaner, Japaner, Engländer all follow the -er pattern.
+
+Wirtschaft — economics or business. Like Informatik and Medizin, it takes no article when used as a field of study after studieren.
+
+15
+spricht drei Sprachen — sprechen is an irregular verb with a stem vowel change in the second and third person singular: ich spreche, du sprichst, er/sie spricht. You will see this pattern on lines 16–18. Irregular verbs with e → i changes are very common in German: geben (er gibt), lesen (er liest), nehmen (er nimmt).
+
+Sprachen — plural of Sprache (language, f.). The plural adds an umlaut and -en: Sprache → Sprachen. The same pattern applies to Nacht → Nächte, Hand → Hände.
+
+16
+spreche Spanisch, Deutsch und auch ein bisschen Englisch — language names in German are always capitalised (they are nouns): Spanisch, Deutsch, Englisch, Französisch, Arabisch. No article is used after sprechen.
+
+ein bisschen — a little bit. This is a fixed, very common phrase. bisschen is a diminutive of Bissen (bite/morsel). You can use it before any adjective or noun: ein bisschen müde (a little tired), ein bisschen Geld (a little money).
+
+17
+Sprichst du auch Französisch? — a yes/no question using sprechen. Note the stem vowel change again: sprichst (not sprechst). The verb goes to position 1 for yes/no questions, and the stem change applies in the du-form.
+
+auch — means "also" or "too." Its position is flexible but it typically sits right before the word it modifies: Ich spreche auch Englisch (I also speak English), Sprichst du auch Französisch? (Do you also speak French?).
+
+18
+kein Französisch — kein negates a noun that would otherwise have no article or an indefinite article. Compare: Ich spreche Deutsch (positive) → Ich spreche kein Deutsch (negative). This is different from nicht, which negates verbs and adjectives: Ich spreche nicht gut (I don't speak well).
+
+mein Deutsch — when you talk about your own ability in a language, you use a possessive + the language name: mein Deutsch ist gut, sein Englisch ist schlecht. Here the language name functions as a noun (hence capitalised) and takes the possessive.
+
+19
+Woher — a compound question word: wo (where) + her (from, directional). It specifically asks about origin or source. The answer always uses aus: Woher kommst du? — Ich komme aus Madrid. Compare: Wo wohnst du? (Where do you live?) uses wohnen, not kommen aus.
+
+kommst du, Miguel? — the comma before a name being directly addressed is a rule in German punctuation. Whenever you call someone by name in a sentence, the name is set off with a comma: Wie geht es dir, Anna? Sprichst du Deutsch, Miguel?
+
+20
+Hauptstadt — capital city. A compound noun: Haupt (main/head) + Stadt (city). German is famous for building long compound nouns this way. The gender and plural always follow the last word: die Stadt → die Hauptstadt.
+
+von Spanien — von + dative means "of" for possession and origin. die Hauptstadt von Spanien = the capital of Spain. Note that Spanien (like most country names) has no article, so von is simply followed directly by the name.
+
+21
+Freunde — plural of Freund (friend, m.). The plural adds an umlaut: Freund → Freunde. Notice that the sentence uses sind (are) not ist (is), because Thomas, Sara und Miguel is a plural subject.
+
+jetzt — now. A simple time adverb that can appear in various positions in a sentence. Here it comes after the verb: sind jetzt Freunde.
+
+22
+Ländern — dative plural of Land (country, n.). The plural of Land is Länder (with umlaut), and in the dative plural all nouns add -n if they don't already end in -n: Länder → Ländern, Männer → Männern, Kinder → Kindern. The dative here is triggered by aus. You will study the dative case fully in the Dativ lesson.
+
+23
+jeden Tag — every day. Tag (day) is masculine (der Tag), and jeden is its accusative masculine form. Accusative is used for time expressions that answer the question "how often?" or "how long?": jeden Morgen (every morning), jeden Abend (every evening), einen Monat lang (for a month).
+
+Alle drei — all three. alle is a determiner that agrees with the noun it replaces; here it stands alone (all three of them) without a noun following it. This is a very natural way to refer back to a previously mentioned group.

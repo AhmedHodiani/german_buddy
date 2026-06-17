@@ -32,57 +32,89 @@
     .app-header {
       background: var(--card);
       border-bottom: 1px solid var(--border);
-      padding: 1rem 2rem;
+      padding: 1.1rem 2rem;
       display: flex;
       align-items: baseline;
       gap: 0.75rem;
     }
 
     .app-header h1 {
-      font-size: 1.1rem;
+      font-size: 1.15rem;
       font-weight: 800;
       letter-spacing: -0.02em;
     }
 
     .app-header span {
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       color: var(--muted);
     }
 
-    /* ── Page content ── */
+    /* ── Content ── */
     .content {
-      max-width: 900px;
+      max-width: 960px;
       margin: 0 auto;
       padding: 2.5rem 1.5rem 5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5rem;
     }
 
-    .section-title {
+    /* ── Unit section ── */
+    .unit-section {}
+
+    .unit-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .unit-num {
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-bd);
+      background: var(--accent-lt);
+      border: 1px solid #f0d470;
+      border-radius: 99px;
+      padding: 0.2rem 0.6rem;
+      white-space: nowrap;
+    }
+
+    .unit-title {
       font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.07em;
       text-transform: uppercase;
       color: var(--muted);
-      margin-bottom: 1rem;
+    }
+
+    .unit-divider {
+      flex: 1;
+      height: 1px;
+      background: var(--border);
     }
 
     /* ── Lesson grid ── */
     .lessons-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 1rem;
+      grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+      gap: 0.85rem;
     }
 
+    /* ── Lesson card ── */
     .lesson-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--r-lg);
       box-shadow: var(--shadow);
-      padding: 1.4rem 1.5rem;
+      padding: 1.25rem 1.4rem;
       text-decoration: none;
       color: inherit;
       display: flex;
       flex-direction: column;
-      gap: 0.6rem;
+      gap: 0.5rem;
       transition: box-shadow 0.15s, transform 0.12s, border-color 0.15s;
       cursor: pointer;
     }
@@ -90,11 +122,20 @@
     .lesson-card:hover {
       box-shadow: 0 2px 4px rgba(0,0,0,0.06), 0 8px 28px rgba(0,0,0,0.11);
       transform: translateY(-2px);
-      border-color: #d4cfc6;
+      border-color: #d0cbc2;
     }
 
-    .lesson-card:active {
-      transform: translateY(0);
+    .lesson-card:active { transform: translateY(0); }
+
+    .lesson-card.locked {
+      cursor: default;
+      opacity: 0.55;
+    }
+
+    .lesson-card.locked:hover {
+      box-shadow: var(--shadow);
+      transform: none;
+      border-color: var(--border);
     }
 
     .card-top {
@@ -104,96 +145,171 @@
     }
 
     .level-badge {
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       font-weight: 800;
       letter-spacing: 0.06em;
       color: var(--accent-bd);
       background: var(--accent-lt);
       border: 1px solid #f0d470;
       border-radius: 99px;
-      padding: 0.18rem 0.55rem;
+      padding: 0.17rem 0.52rem;
     }
 
-    .card-arrow {
-      font-size: 1rem;
-      color: var(--border);
-      transition: color 0.15s, transform 0.15s;
+    .status-badge {
+      font-size: 0.67rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      border-radius: 99px;
+      padding: 0.17rem 0.52rem;
     }
 
-    .lesson-card:hover .card-arrow {
-      color: var(--accent);
-      transform: translateX(3px);
+    .status-badge.available {
+      color: #166534;
+      background: #dcfce7;
+      border: 1px solid #86efac;
+    }
+
+    .status-badge.coming_soon {
+      color: var(--muted);
+      background: #f4f4f5;
+      border: 1px solid #d4d4d8;
     }
 
     .card-title {
-      font-size: 1.05rem;
+      font-size: 0.98rem;
       font-weight: 700;
       letter-spacing: -0.01em;
       line-height: 1.3;
     }
 
     .card-desc {
-      font-size: 0.82rem;
+      font-size: 0.79rem;
       color: var(--muted);
       line-height: 1.55;
     }
 
-    /* ── Error / loading ── */
-    .status {
+    .card-focus {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+      margin-top: 0.25rem;
+    }
+
+    .focus-tag {
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: #52525b;
+      background: #f4f4f5;
+      border: 1px solid #e4e4e7;
+      border-radius: 5px;
+      padding: 0.13rem 0.45rem;
+    }
+
+    /* ── Status / error ── */
+    .status-msg {
       font-size: 0.9rem;
       color: var(--muted);
       padding: 2rem 0;
     }
 
-    .status.error { color: #dc2626; }
+    .status-msg.error { color: #dc2626; }
   </style>
 </head>
 <body>
 
 <header class="app-header">
   <h1>German Buddy</h1>
-  <span>Choose a lesson to begin</span>
+  <span>A1 — Complete Beginner Course</span>
 </header>
 
-<div class="content">
-  <p class="section-title">Lessons</p>
-  <div class="lessons-grid" id="lessons-grid">
-    <p class="status" id="status-msg">Loading&hellip;</p>
-  </div>
+<div class="content" id="content">
+  <p class="status-msg" id="status-msg">Loading&hellip;</p>
 </div>
 
 <script>
+const UNIT_NAMES = {
+  1: 'Getting Started',
+  2: 'People & Places',
+  3: 'Daily Life',
+  4: 'The World Around You',
+  5: 'Grammar Foundations',
+  6: 'Communication Skills',
+};
+
 async function init() {
-  const grid   = document.getElementById('lessons-grid');
-  const status = document.getElementById('status-msg');
+  const content   = document.getElementById('content');
+  const statusMsg = document.getElementById('status-msg');
 
   try {
     const res = await fetch('lessons.json');
     if (!res.ok) throw new Error(`lessons.json: ${res.status}`);
     const lessons = await res.json();
 
-    grid.innerHTML = '';
+    content.innerHTML = '';
 
+    // Group by unit
+    const units = {};
     for (const lesson of lessons) {
-      const a = document.createElement('a');
-      a.className = 'lesson-card';
-      a.href      = `german_buddy.html?lesson=${encodeURIComponent(lesson.id)}`;
+      if (!units[lesson.unit]) units[lesson.unit] = [];
+      units[lesson.unit].push(lesson);
+    }
 
-      a.innerHTML = `
-        <div class="card-top">
-          <span class="level-badge">${lesson.level}</span>
-          <span class="card-arrow">→</span>
+    for (const [unitNum, unitLessons] of Object.entries(units)) {
+      const section = document.createElement('div');
+      section.className = 'unit-section';
+
+      // Unit header
+      section.innerHTML = `
+        <div class="unit-header">
+          <span class="unit-num">Unit ${unitNum}</span>
+          <span class="unit-title">${UNIT_NAMES[unitNum] || ''}</span>
+          <span class="unit-divider"></span>
         </div>
-        <div class="card-title">${lesson.title}</div>
-        <div class="card-desc">${lesson.description}</div>
       `;
 
-      grid.appendChild(a);
+      // Lesson grid
+      const grid = document.createElement('div');
+      grid.className = 'lessons-grid';
+
+      for (const lesson of unitLessons) {
+        const isAvailable = lesson.status === 'available';
+
+        // Pick a few grammar/vocab highlights as tags
+        const tags = [
+          ...(lesson.language_focus.grammar || []).slice(0, 2),
+          ...(lesson.language_focus.vocabulary || []).slice(0, 1),
+        ].map(t => t.split(':')[0].split('—')[0].trim()).slice(0, 3);
+
+        const card = document.createElement(isAvailable ? 'a' : 'div');
+        card.className = 'lesson-card' + (isAvailable ? '' : ' locked');
+        if (isAvailable) {
+          card.href = `german_buddy.html?lesson=${encodeURIComponent(lesson.id)}`;
+        }
+
+        card.innerHTML = `
+          <div class="card-top">
+            <span class="level-badge">${lesson.level}</span>
+            <span class="status-badge ${lesson.status}">
+              ${lesson.status === 'available' ? 'Available' : 'Coming soon'}
+            </span>
+          </div>
+          <div class="card-title">${lesson.title}</div>
+          <div class="card-desc">${lesson.description}</div>
+          <div class="card-focus">
+            ${tags.map(t => `<span class="focus-tag">${t}</span>`).join('')}
+          </div>
+        `;
+
+        grid.appendChild(card);
+      }
+
+      section.appendChild(grid);
+      content.appendChild(section);
     }
 
   } catch (err) {
-    status.className   = 'status error';
-    status.textContent = `Error: ${err.message}`;
+    statusMsg.className   = 'status-msg error';
+    statusMsg.textContent = `Error: ${err.message}`;
     console.error(err);
   }
 }
