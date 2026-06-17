@@ -418,7 +418,7 @@
   <span class="lang-badge">DE → EN</span>
 </header>
 
-<audio id="audio" src="speech.wav" preload="auto"></audio>
+<audio id="audio" preload="auto"></audio>
 
 <div class="sticky-player">
   <div class="progress-row">
@@ -890,12 +890,31 @@ window.addEventListener('keydown', e => {
 async function init() {
   const loadingMsg = document.getElementById('loading-msg');
 
+  // Resolve lesson folder from ?lesson= param
+  const params = new URLSearchParams(window.location.search);
+  const lesson = params.get('lesson');
+  if (!lesson) { window.location.href = 'index.html'; return; }
+
+  // Back-link in header
+  const backBtn = document.createElement('a');
+  backBtn.href      = 'index.html';
+  backBtn.textContent = '← Lessons';
+  backBtn.style.cssText =
+    'font-size:0.8rem;font-weight:600;color:var(--muted);text-decoration:none;margin-right:0.5rem;';
+  backBtn.onmouseenter = () => backBtn.style.color = 'var(--text)';
+  backBtn.onmouseleave = () => backBtn.style.color = 'var(--muted)';
+  const header = document.querySelector('.app-header');
+  header.insertBefore(backBtn, header.firstChild);
+
+  // Point audio at lesson folder
+  document.getElementById('audio').src = `${lesson}/speech.wav`;
+
   try {
     const [gridRes, transRes, literalRes, notesRes] = await Promise.all([
-      fetch('speech.TextGrid'),
-      fetch('translations.txt'),
-      fetch('literal_translations.txt'),
-      fetch('notes.txt'),
+      fetch(`${lesson}/speech.TextGrid`),
+      fetch(`${lesson}/translations.txt`),
+      fetch(`${lesson}/literal_translations.txt`),
+      fetch(`${lesson}/notes.txt`),
     ]);
 
     if (!gridRes.ok)    throw new Error(`TextGrid: ${gridRes.status}`);
