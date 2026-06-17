@@ -1,0 +1,26 @@
+Anna | kauft | Brot
+Anna | buys | bread
+
+Anna | wohnt | in München. | Sie | ist Studentin. | Anna | steht | jeden | Tag | um | 7 | Uhr | auf.
+Anna | lives | in Munich. | She | is a student. | Anna | gets up | every | day | at | 7 | o'clock. | ^7
+
+Am Morgen | geht | Anna | zum Markt. | Der Markt | ist | in der Nähe. | Sie | kauft | Brot, | Käse | und | Äpfel.
+In the morning | goes | Anna | to the market. | The market | is | nearby. | She | buys | bread, | cheese | and | apples.
+
+Der Verkäufer | heißt | Herr Schmidt. | Er | ist | sehr | freundlich.
+The seller | is called | Mr. Schmidt. | He | is | very | friendly.
+
+„Guten Morgen, | Anna! | Wie geht es dir?", | fragt er.
+"Good morning, | Anna! | How are you?", | he asks.
+
+„Mir geht es gut, | danke! | Und dir?", | antwortet | Anna.
+"I'm doing well, | thank you! | And you?", | replies | Anna.
+
+„Auch gut!", | sagt | Herr Schmidt. | Er | gibt | Anna | das Brot.
+"Good too!", | says | Mr. Schmidt. | He | gives | Anna | the bread.
+
+Anna | bezahlt | fünf Euro. | Sie | sagt | „Danke" | und | „Auf Wiedersehen". | Dann | geht sie | nach Hause.
+Anna | pays | five euros. | She | says | "Thank you" | and | "Goodbye". | Then | she goes | home.
+
+Zu Hause | trinkt | Anna | einen Kaffee | und | isst | ihr Frühstück: | Brot | mit | Käse. | Es | schmeckt | sehr gut!
+At home | drinks | Anna | a coffee | and | eats | her breakfast: | bread | with | cheese. | It | tastes | very good!

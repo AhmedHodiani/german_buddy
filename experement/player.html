@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Speech Player</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #f5f4f0;
+      color: #1a1a1a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1rem 4rem;
+    }
+
+    /* ── Page header ── */
+    .page-header {
+      width: 100%;
+      max-width: 780px;
+      margin-bottom: 1.5rem;
+    }
+
+    .page-header h1 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #555;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    /* ── Player card ── */
+    .player-card {
+      background: #fff;
+      border: 1px solid #e0ddd6;
+      border-radius: 14px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+      width: 100%;
+      max-width: 780px;
+      padding: 1.5rem 1.75rem 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    /* ── Progress bar ── */
+    .progress-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .time-label {
+      font-size: 0.8rem;
+      font-variant-numeric: tabular-nums;
+      color: #666;
+      white-space: nowrap;
+      min-width: 3.2rem;
+    }
+
+    .time-label.right { text-align: right; }
+
+    input[type="range"].progress {
+      -webkit-appearance: none;
+      appearance: none;
+      flex: 1;
+      height: 5px;
+      border-radius: 5px;
+      background: #e0ddd6;
+      outline: none;
+      cursor: pointer;
+      accent-color: #f0a500;
+    }
+
+    input[type="range"].progress::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: #f0a500;
+      cursor: pointer;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    }
+
+    input[type="range"].progress::-moz-range-thumb {
+      width: 15px;
+      height: 15px;
+      border: none;
+      border-radius: 50%;
+      background: #f0a500;
+      cursor: pointer;
+    }
+
+    /* ── Transport controls ── */
+    .controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+    }
+
+    .btn {
+      border: none;
+      cursor: pointer;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: background 0.12s, transform 0.08s;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.45rem 0.85rem;
+      background: #f0ece3;
+      color: #333;
+      line-height: 1;
+    }
+
+    .btn:hover  { background: #e6e0d4; }
+    .btn:active { transform: scale(0.96); }
+
+    .btn-play {
+      padding: 0.55rem 1.4rem;
+      background: #f0a500;
+      color: #fff;
+      font-size: 0.95rem;
+      border-radius: 10px;
+    }
+
+    .btn-play:hover  { background: #d99200; }
+
+    .btn-mode {
+      margin-left: 0.5rem;
+      border-left: 1px solid #d0ccc4;
+      padding-left: 1rem;
+      color: #555;
+      min-width: 5rem;
+    }
+
+    .btn-mode.literal {
+      color: #b36000;
+      font-style: italic;
+    }
+
+    .btn-icon {
+      font-size: 1rem;
+    }
+
+    /* ── Text card ── */
+    .text-card {
+      background: #fff;
+      border: 1px solid #e0ddd6;
+      border-radius: 14px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+      width: 100%;
+      max-width: 780px;
+      padding: 1.75rem 2rem;
+    }
+
+    .text-card .title-line {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 1.1rem;
+      line-height: 1.5;
+    }
+
+    .paragraph {
+      font-size: 1.05rem;
+      line-height: 1.85;
+      margin-bottom: 0.85rem;
+    }
+
+    .paragraph:last-child { margin-bottom: 0; }
+
+    /* ── English translation line ── */
+    .en-line {
+      font-size: 0.875rem;
+      color: #888;
+      font-style: italic;
+      line-height: 1.65;
+      margin-top: 0.1rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .en-line:last-child { margin-bottom: 0; }
+
+    /* tighten German paragraph when en-line follows */
+    .paragraph { margin-bottom: 0.15rem; }
+    .title-line { margin-bottom: 0.15rem; }
+
+    /* ── Word spans ── */
+    span.word {
+      display: inline;
+      border-radius: 4px;
+      padding: 1px 0;
+      cursor: default;
+      transition: background 0.1s;
+    }
+
+    span.word.linked {
+      cursor: pointer;
+    }
+
+    span.word.linked:hover {
+      background: #e8f4ff;
+      outline: 1px solid #b3d6f5;
+    }
+
+    span.word.active,
+    span.word.active:hover {
+      background: #ffe066;
+      outline: 2px solid #f0c000;
+      border-radius: 4px;
+      padding: 1px 3px;
+      margin: 0 -2px;
+    }
+
+    span.word.en.linked {
+      cursor: pointer;
+    }
+
+    span.word.en.linked:hover {
+      background: #e8f4ff;
+      outline: 1px solid #b3d6f5;
+    }
+
+    span.word.en.active,
+    span.word.en.active:hover {
+      background: #ffe066;
+      outline: 2px solid #f0c000;
+      border-radius: 4px;
+      padding: 1px 3px;
+      margin: 0 -2px;
+      font-style: normal;
+    }
+
+    span.word.missing {
+      color: #cc2200;
+      cursor: default;
+    }
+
+    /* ── Loading / error ── */
+    .status-msg {
+      font-size: 0.9rem;
+      color: #888;
+      text-align: center;
+      padding: 2rem 0;
+    }
+
+    .status-msg.error { color: #cc2200; }
+
+    /* ── Legend ── */
+    .legend {
+      width: 100%;
+      max-width: 780px;
+      margin-top: 1rem;
+      display: flex;
+      gap: 1.25rem;
+      font-size: 0.8rem;
+      color: #666;
+      flex-wrap: wrap;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .legend-swatch {
+      display: inline-block;
+      width: 14px;
+      height: 14px;
+      border-radius: 3px;
+    }
+
+    .legend-swatch.active  { background: #ffe066; border: 1.5px solid #f0c000; }
+    .legend-swatch.linked  { background: #e8f4ff; border: 1.5px solid #b3d6f5; }
+    .legend-swatch.missing { background: transparent; border: 1.5px solid #cc2200; }
+  </style>
+</head>
+<body>
+
+<div class="page-header">
+  <h1>Speech Player</h1>
+</div>
+
+<!-- Hidden native audio -->
+<audio id="audio" src="speech.wav" preload="auto"></audio>
+
+<!-- Player controls card -->
+<div class="player-card">
+  <div class="progress-row">
+    <span class="time-label" id="time-current">0:00</span>
+    <input type="range" class="progress" id="progress" min="0" step="0.01" value="0" />
+    <span class="time-label right" id="time-total">0:00</span>
+  </div>
+  <div class="controls">
+    <button class="btn" id="btn-back" title="Rewind 5 seconds">
+      <span class="btn-icon">&#x23EE;</span> 5s
+    </button>
+    <button class="btn btn-play" id="btn-play">
+      <span id="play-icon">&#x25B6;</span>&nbsp;Play
+    </button>
+    <button class="btn" id="btn-fwd" title="Forward 5 seconds">
+      5s <span class="btn-icon">&#x23ED;</span>
+    </button>
+    <button class="btn btn-mode" id="btn-mode" title="Toggle translation mode">
+      Normal
+    </button>
+  </div>
+</div>
+
+<!-- Text display card -->
+<div class="text-card" id="text-card">
+  <div class="status-msg" id="loading-msg">Loading&hellip;</div>
+</div>
+
+<!-- Legend -->
+<div class="legend">
+  <div class="legend-item">
+    <span class="legend-swatch active"></span> Currently speaking
+  </div>
+  <div class="legend-item">
+    <span class="legend-swatch linked"></span> Click to seek
+  </div>
+  <div class="legend-item">
+    <span class="legend-swatch missing"></span> Not found in alignment
+  </div>
+</div>
+
+<script>
+// ─────────────────────────────────────────────
+//  Utilities
+// ─────────────────────────────────────────────
+
+function formatTime(secs) {
+  if (isNaN(secs)) return '0:00';
+  const m = Math.floor(secs / 60);
+  const s = Math.floor(secs % 60).toString().padStart(2, '0');
+  return `${m}:${s}`;
+}
+
+// Strip leading/trailing punctuation to get the bare word for matching.
+// Keeps internal hyphens (compound words) and German special chars.
+function normalizeToken(token) {
+  return token
+    .replace(/^[„"""''«»\-–—()\[\]{}<>!?,.:;#@*\/\\]+/g, '')
+    .replace(/[„"""''«»\-–—()\[\]{}<>!?,.:;#@*\/\\]+$/g, '')
+    .toLowerCase()
+    .trim();
+}
+
+// ─────────────────────────────────────────────
+//  TextGrid parser — words tier only
+// ─────────────────────────────────────────────
+
+function parseTextGrid(raw) {
+  const timings = [];
+
+  // Isolate the "words" tier: from its name declaration up to the next tier's name
+  const wordsStart = raw.indexOf('name = "words"');
+  if (wordsStart === -1) return timings;
+  const phonesStart = raw.indexOf('name = "phones"', wordsStart + 1);
+  const block = raw.slice(wordsStart, phonesStart !== -1 ? phonesStart : raw.length);
+
+  // Match every interval block inside the tier
+  const intervalRe = /intervals\s*\[\d+\]\s*:\s*\n\s*xmin\s*=\s*([\d.]+)\s*\n\s*xmax\s*=\s*([\d.]+)\s*\n\s*text\s*=\s*"([^"]*)"/g;
+  let m;
+  while ((m = intervalRe.exec(block)) !== null) {
+    const word = m[3].trim();
+    if (word === '') continue; // silence
+    timings.push({ word: word.toLowerCase(), start: parseFloat(m[1]), end: parseFloat(m[2]) });
+  }
+  return timings;
+}
+
+// ─────────────────────────────────────────────
+//  Translations parser  (pipe-delimited format)
+//  Two lines per block separated by blank lines.
+//  German cells may contain multiple words (space-split for TextGrid matching).
+//  English cells are displayed as-is (phrase-level).
+//  ^N in an English cell = backreference: link that German column to English
+//  group N (1-based), useful for separable verbs like steht…auf.
+// ─────────────────────────────────────────────
+
+function parseTranslations(raw) {
+  const entries = [];
+  const blocks  = raw.trim().split(/\n[ \t]*\n/);
+
+  for (const block of blocks) {
+    const rows    = block.trim().split('\n');
+    if (rows.length < 2) continue;
+    const deCells = rows[0].split('|').map(s => s.trim());
+    const enCells = rows[1].split('|').map(s => s.trim());
+
+    // Resolve backreferences: build col→effectiveGroup map and collect en phrases
+    const enGroupMap = {};   // col (0-based) → effective group index
+    const enPhrases  = [];   // { text, group }
+
+    for (let col = 0; col < enCells.length; col++) {
+      const cell = enCells[col];
+      const br   = cell.match(/^\^(\d+)$/);
+      if (br) {
+        enGroupMap[col] = parseInt(br[1], 10) - 1;  // redirect to 0-based target
+      } else {
+        enGroupMap[col] = col;
+        if (cell && cell !== '—') {
+          enPhrases.push({ text: cell, group: col });
+        }
+      }
+    }
+
+    // Expand German cells → individual word tokens with resolved group IDs
+    const deWords = [];
+    for (let col = 0; col < deCells.length; col++) {
+      const effGroup = enGroupMap[col] !== undefined ? enGroupMap[col] : col;
+      for (const w of deCells[col].split(/\s+/).filter(Boolean)) {
+        deWords.push({ text: w, group: effGroup });
+      }
+    }
+
+    entries.push({ deWords, enPhrases });
+  }
+  return entries;
+}
+
+// ─────────────────────────────────────────────
+//  Match de words → TextGrid timings
+// ─────────────────────────────────────────────
+
+function matchTranslations(entries, timings) {
+  const queue = {};
+  for (const t of timings) {
+    if (!queue[t.word]) queue[t.word] = [];
+    queue[t.word].push(t);
+  }
+
+  return entries.map((entry, lineIdx) => {
+    const deTokens = entry.deWords.map(w => {
+      const norm   = normalizeToken(w.text);
+      const timing = (norm && queue[norm] && queue[norm].length > 0)
+        ? queue[norm].shift()
+        : null;
+      return { display: w.text, timing, norm, group: w.group, lineIdx };
+    });
+
+    const enTokens = entry.enPhrases.map(p => ({
+      display: p.text, group: p.group, lineIdx
+    }));
+
+    return { deTokens, enTokens };
+  });
+}
+
+// ─────────────────────────────────────────────
+//  DOM rendering  (bilingual)
+// ─────────────────────────────────────────────
+
+let linkedSpans    = [];
+let effectiveEnds  = [];
+let groupToEnSpans = new Map();  // key: `${lineIdx}-${group}` → [spans]
+
+function renderBilingualText(matchedLines) {
+  const card = document.getElementById('text-card');
+  card.innerHTML = '';
+  linkedSpans    = [];
+  groupToEnSpans = new Map();
+
+  matchedLines.forEach((line, lineIdx) => {
+
+    // ── German paragraph ──
+    const dePara = document.createElement('p');
+    dePara.className = lineIdx === 0 ? 'title-line' : 'paragraph';
+
+    line.deTokens.forEach((tok, i) => {
+      if (i > 0) dePara.appendChild(document.createTextNode(' '));
+
+      const span = document.createElement('span');
+      span.className  = 'word';
+      span.textContent = tok.display;
+
+      if (tok.timing) {
+        span.classList.add('linked');
+        span.dataset.start = tok.timing.start;
+        span.dataset.end   = tok.timing.end;
+        span.dataset.line  = lineIdx;
+        span.dataset.group = tok.group;
+        span.title = `${tok.norm}  [${tok.timing.start.toFixed(2)}s – ${tok.timing.end.toFixed(2)}s]`;
+        span.addEventListener('click', () => {
+          audio.currentTime = tok.timing.start;
+          audio.play();
+        });
+        linkedSpans.push(span);
+      } else if (tok.norm !== '') {
+        span.classList.add('missing');
+        span.title = `"${tok.norm}" not found in alignment`;
+      }
+
+      dePara.appendChild(span);
+    });
+
+    // ── English paragraph ──
+    const enPara = document.createElement('p');
+    enPara.className = 'en-line';
+
+    line.enTokens.forEach((tok, i) => {
+      if (i > 0) enPara.appendChild(document.createTextNode(' '));
+
+      const span = document.createElement('span');
+      span.className   = 'word en linked';
+      span.textContent = tok.display;
+      span.dataset.line  = lineIdx;
+      span.dataset.group = tok.group;
+
+      // Click → seek to earliest German timing in this group
+      span.addEventListener('click', () => {
+        const candidates = linkedSpans.filter(
+          s => +s.dataset.line === lineIdx && +s.dataset.group === tok.group
+        );
+        if (candidates.length > 0) {
+          const t = Math.min(...candidates.map(s => +s.dataset.start));
+          audio.currentTime = t;
+          audio.play();
+        }
+      });
+
+      const key = `${lineIdx}-${tok.group}`;
+      if (!groupToEnSpans.has(key)) groupToEnSpans.set(key, []);
+      groupToEnSpans.get(key).push(span);
+
+      enPara.appendChild(span);
+    });
+
+    card.appendChild(dePara);
+    card.appendChild(enPara);
+  });
+
+  // Sort linkedSpans by start time
+  linkedSpans.sort((a, b) => +a.dataset.start - +b.dataset.start);
+
+  effectiveEnds = linkedSpans.map((span, i) =>
+    i < linkedSpans.length - 1
+      ? +linkedSpans[i + 1].dataset.start
+      : +span.dataset.end
+  );
+}
+
+// ─────────────────────────────────────────────
+//  Active word highlight  (German + English)
+// ─────────────────────────────────────────────
+
+let lastActiveSpan    = null;
+let lastActiveEnSpans = [];
+
+function updateActiveWord(currentTime) {
+  let lo = 0, hi = linkedSpans.length - 1, found = null;
+  while (lo <= hi) {
+    const mid = (lo + hi) >> 1;
+    const s   = +linkedSpans[mid].dataset.start;
+    const e   = effectiveEnds[mid];
+    if (currentTime >= s && currentTime < e) { found = linkedSpans[mid]; break; }
+    if (currentTime < s) hi = mid - 1;
+    else                 lo = mid + 1;
+  }
+
+  if (found === lastActiveSpan) return;
+
+  // Deactivate previous
+  if (lastActiveSpan) lastActiveSpan.classList.remove('active');
+  for (const s of lastActiveEnSpans) s.classList.remove('active');
+  lastActiveEnSpans = [];
+
+  if (found) {
+    found.classList.add('active');
+    found.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+
+    // Activate corresponding English spans
+    const key     = `${found.dataset.line}-${found.dataset.group}`;
+    const enSpans = groupToEnSpans.get(key) || [];
+    for (const s of enSpans) {
+      s.classList.add('active');
+      lastActiveEnSpans.push(s);
+    }
+  }
+
+  lastActiveSpan = found;
+}
+
+// ─────────────────────────────────────────────
+//  Audio controls
+// ─────────────────────────────────────────────
+
+const audio    = document.getElementById('audio');
+const progress = document.getElementById('progress');
+const timeCur  = document.getElementById('time-current');
+const timeTot  = document.getElementById('time-total');
+const btnPlay  = document.getElementById('btn-play');
+const playIcon = document.getElementById('play-icon');
+const btnBack  = document.getElementById('btn-back');
+const btnFwd   = document.getElementById('btn-fwd');
+
+audio.addEventListener('loadedmetadata', () => {
+  progress.max = audio.duration;
+  timeTot.textContent = formatTime(audio.duration);
+});
+
+// ── rAF loop — replaces timeupdate for smooth 60fps highlight + scrub ──
+let rafId = null;
+
+function rafTick() {
+  const t = audio.currentTime;
+  if (!progress.dragging) progress.value = t;
+  timeCur.textContent = formatTime(t);
+  updateActiveWord(t);
+  rafId = requestAnimationFrame(rafTick);
+}
+
+function startRaf() { if (!rafId) rafId = requestAnimationFrame(rafTick); }
+function stopRaf()  { if (rafId)  { cancelAnimationFrame(rafId); rafId = null; } }
+
+audio.addEventListener('play', () => {
+  startRaf();
+  btnPlay.innerHTML = '<span id="play-icon">&#x23F8;</span>&nbsp;Pause';
+  btnPlay.style.background = '#888';
+});
+audio.addEventListener('pause', () => {
+  stopRaf();
+  // Sync position one last time (e.g. after a seek while paused)
+  const t = audio.currentTime;
+  progress.value = t;
+  timeCur.textContent = formatTime(t);
+  updateActiveWord(t);
+  btnPlay.innerHTML = '<span id="play-icon">&#x25B6;</span>&nbsp;Play';
+  btnPlay.style.background = '';
+});
+audio.addEventListener('ended', () => {
+  stopRaf();
+  if (lastActiveSpan) { lastActiveSpan.classList.remove('active'); lastActiveSpan = null; }
+  for (const s of lastActiveEnSpans) s.classList.remove('active');
+  lastActiveEnSpans = [];
+  btnPlay.innerHTML = '<span id="play-icon">&#x25B6;</span>&nbsp;Play';
+  btnPlay.style.background = '';
+});
+
+btnPlay.addEventListener('click', () => {
+  audio.paused ? audio.play() : audio.pause();
+});
+
+btnBack.addEventListener('click', () => {
+  audio.currentTime = Math.max(0, audio.currentTime - 5);
+});
+btnFwd.addEventListener('click', () => {
+  audio.currentTime = Math.min(audio.duration, audio.currentTime + 5);
+});
+
+// Progress bar scrubbing
+progress.addEventListener('mousedown', () => { progress.dragging = true; });
+progress.addEventListener('touchstart', () => { progress.dragging = true; }, { passive: true });
+progress.addEventListener('input', () => {
+  timeCur.textContent = formatTime(parseFloat(progress.value));
+  updateActiveWord(parseFloat(progress.value));
+});
+progress.addEventListener('change', () => {
+  audio.currentTime = parseFloat(progress.value);
+  progress.dragging = false;
+});
+window.addEventListener('mouseup',  () => { progress.dragging = false; });
+window.addEventListener('touchend', () => { progress.dragging = false; });
+
+// Keyboard shortcuts
+window.addEventListener('keydown', e => {
+  if (['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return;
+  if (e.key === ' ' || e.key === 'k') { e.preventDefault(); audio.paused ? audio.play() : audio.pause(); }
+  if (e.key === 'ArrowLeft'  || e.key === 'j') { audio.currentTime = Math.max(0, audio.currentTime - 5); }
+  if (e.key === 'ArrowRight' || e.key === 'l') { audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + 5); }
+});
+
+// ─────────────────────────────────────────────
+//  Bootstrap: load both files then render
+// ─────────────────────────────────────────────
+
+async function init() {
+  const loadingMsg = document.getElementById('loading-msg');
+
+  try {
+    const [gridRes, transRes, literalRes] = await Promise.all([
+      fetch('speech.TextGrid'),
+      fetch('translations.txt'),
+      fetch('literal_translations.txt'),
+    ]);
+
+    if (!gridRes.ok)    throw new Error(`Failed to load TextGrid: ${gridRes.status}`);
+    if (!transRes.ok)   throw new Error(`Failed to load translations.txt: ${transRes.status}`);
+    if (!literalRes.ok) throw new Error(`Failed to load literal_translations.txt: ${literalRes.status}`);
+
+    const [gridRaw, transRaw, literalRaw] = await Promise.all([
+      gridRes.text(), transRes.text(), literalRes.text()
+    ]);
+
+    const timings = parseTextGrid(gridRaw);
+    if (timings.length === 0) throw new Error('No word timings found in TextGrid.');
+
+    // Parse and match both translation modes up front
+    window._matched = {
+      normal:  matchTranslations(parseTranslations(transRaw),   timings),
+      literal: matchTranslations(parseTranslations(literalRaw), timings),
+    };
+
+    renderBilingualText(window._matched.normal);
+
+    // ── Toggle button ──
+    const btnMode = document.getElementById('btn-mode');
+    let mode = 'normal';
+
+    btnMode.addEventListener('click', () => {
+      mode = mode === 'normal' ? 'literal' : 'normal';
+      btnMode.textContent = mode === 'normal' ? 'Normal' : 'Literal';
+      btnMode.classList.toggle('literal', mode === 'literal');
+      renderBilingualText(window._matched[mode]);
+    });
+
+  } catch (err) {
+    loadingMsg.className = 'status-msg error';
+    loadingMsg.textContent = `Error: ${err.message}`;
+    console.error(err);
+  }
+}
+
+init();
+</script>
+</body>
+</html>
