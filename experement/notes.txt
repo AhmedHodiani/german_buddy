@@ -1,0 +1,68 @@
+1
+"Anna kauft Brot" is the simplest possible German sentence: subject + verb + object. German default word order is the same as English (SVO), but this changes in other sentence types you'll see later.
+
+kaufen (to buy) is a regular verb. Present tense: ich kaufe, du kaufst, er/sie kauft, wir kaufen. The -t ending marks third person singular — the same ending you'll see on almost every verb in this story.
+
+das Brot — bread is neuter in German. German has three genders: masculine (der), feminine (die), and neuter (das). Gender must be memorized with each noun; there is no reliable logic. A common learner tip: always learn a noun as "der/die/das + noun," never the noun alone.
+
+2
+wohnen means to reside or dwell — it describes where you live permanently. It is different from leben (to live in the broader sense of "to be alive" or "to live life"). Germans say: Ich wohne in Berlin, not Ich lebe in Berlin, when giving an address.
+
+Studentin — the -in suffix makes a noun feminine. The male form is Student. This pattern is extremely common: Verkäufer → Verkäuferin, Lehrer → Lehrerin. Notice there is no article before Studentin here — in German, professions and nationalities after "sein" (to be) drop the article: Sie ist Studentin, Er ist Arzt.
+
+aufstehen is a separable verb meaning "to get up." The prefix auf- splits off and goes to the end: Anna steht auf. The infinitive is one word, but in a sentence the verb and its prefix separate and bookend the rest of the clause. This is one of the most important structural patterns in German.
+
+jeden Tag — "every day." Tag (day) is masculine (der Tag), and jeden is its accusative masculine form. Expressions of time in accusative often answer the question "how often?" or "how long?": jeden Morgen, jeden Abend.
+
+3
+Am Morgen — am is a contraction of an + dem (at the). Morgen here means "morning." The same word Morgen also means "tomorrow" — context makes the difference. am Morgen = in the morning; morgen (lowercase) = tomorrow.
+
+zum Markt — zum is a contraction of zu + dem (to the). These contractions are mandatory in standard German, not optional: you cannot say "zu dem Markt." Other common contractions: im (in dem), beim (bei dem), vom (von dem), ins (in das).
+
+in der Nähe — "nearby," literally "in the nearness." Nähe is a feminine noun (die Nähe), so after the preposition in it takes dative feminine: der. Prepositions like in, an, auf, unter can take either accusative (motion toward) or dative (location/rest). Here it's location → dative.
+
+Äpfel is the plural of Apfel (apple). German plurals are irregular and must be learned per word. This one adds an umlaut: a → ä. Other plural types: add -e, -er, -en, -s, or no change at all.
+
+4
+heißen means "to be called" or "to be named." Ich heiße Anna = My name is Anna. It is one of the first verbs learners encounter and sounds odd in literal translation: "The seller is-called Mr. Schmidt."
+
+der Verkäufer — compound noun: Verkauf (sale) + -er (agent suffix = one who does). German builds long compound nouns by chaining words together with no spaces. The last noun determines the gender: der Kauf is masculine → der Verkäufer.
+
+Herr is the German equivalent of "Mr." It is used before surnames in formal settings. The female equivalent is Frau (also means "woman/wife"). Unlike English, Germans use Herr/Frau with last names even in spoken conversation far more commonly than English speakers use Mr./Mrs.
+
+freundlich — the -lich suffix works just like English -ly, turning nouns into adjectives: Freund (friend) → freundlich (friendly). Other examples: natürlich (natural → naturally/of course), eigentlich (actual → actually), wirklich (real → really).
+
+5
+German quotation marks open at the bottom „ and close at the top " — the opposite of English. This is standard in German print and is worth knowing when you read authentic texts.
+
+Wie geht es dir? — literally "How goes it to you?" This is the informal greeting. The pronoun dir is the dative form of du (you). For formal situations use: Wie geht es Ihnen? (Ihnen = dative of Sie). The structure "es geht mir/dir/ihm gut" (it goes well to me/you/him) is a fixed idiom.
+
+fragt er — after a quoted sentence, German inverts the verb and subject: fragt er, not er fragt. This verb-first inversion after dialogue is a firm grammatical rule, not stylistic choice.
+
+6
+Mir geht es gut — "To me it goes well." The dative pronoun mir (to me) comes first because it is the topic of the sentence. German allows flexible word order: whatever the speaker wants to emphasize or set as topic goes to position 1, but the verb always stays in position 2. This is called the V2 rule.
+
+danke — a standalone word meaning "thank you." Bitte means both "please" and "you're welcome." These two words cover an enormous amount of basic German politeness.
+
+Und dir? — shorthand for "Und wie geht es dir?" Germans routinely drop the full phrase after it has just been established in context, exactly like English "And you?"
+
+7
+geben (to give) is an irregular verb — the vowel changes in second and third person singular: du gibst, er gibt. The past tense (gab) and past participle (gegeben) also change. These strong verbs must be memorized but follow predictable vowel-change patterns.
+
+Er gibt Anna das Brot — this sentence has two objects: Anna (indirect, dative = to whom) and das Brot (direct, accusative = what). In German, when both objects are nouns, dative usually comes before accusative. If the direct object is a pronoun, it flips: Er gibt es Anna.
+
+8
+bezahlen — to pay. Note that Germans pay "five Euro" not "five Euros" — Euro is one of several foreign-origin nouns that does not change in the plural in standard German. Same for Cent.
+
+nach Hause vs. zu Hause — one of the most common points of confusion for learners. nach Hause means "homeward" (motion, direction): gehen nach Hause = go home. zu Hause means "at home" (location): sein zu Hause = be at home. You'll see both in this story.
+
+Dann geht sie nach Hause — after the adverb Dann (then) in position 1, the verb geht must come in position 2, pushing sie to position 3. This is the V2 rule in action: the verb is always the second element of a German main clause, regardless of what comes first.
+
+9
+Zu Hause — see note on line 8. Here Anna is already home, so it is location → zu Hause.
+
+einen Kaffee — Kaffee is masculine (der Kaffee). The indefinite article ein changes form depending on case and gender. In accusative masculine it becomes einen. This is the most important accusative change to learn: der → den, ein → einen.
+
+schmecken — to taste. In German you do not say "it tastes good to me" the way English does. You simply say Es schmeckt gut or Es schmeckt mir gut (it tastes good to me). The subject is always the food, never the person tasting.
+
+Frühstück — breakfast. Literally früh (early) + Stück (piece/bit). German compound words often have a logic when broken apart: Handschuh (glove) = Hand + Schuh (shoe). Learning to spot and decode these compounds dramatically speeds up vocabulary acquisition.
