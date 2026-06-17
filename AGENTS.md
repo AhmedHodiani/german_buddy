@@ -14,6 +14,18 @@ python3 -m http.server 8765
 
 Entry point is `index.html` (lesson picker). The player is `german_buddy.html`.
 
+## Lesson creation scripts
+
+```bash
+# 1. Generate audio from speech.txt (voice: Puck, lang: de-DE)
+python3 scripts/gemini_tts.py <lesson_id>/speech.txt
+
+# 2. Forced alignment — produces speech.TextGrid
+#    ONLY run when lesson folder contains exactly speech.txt + speech.wav (nothing else)
+#    Use a 5-minute timeout — this script is slow
+./scripts/align.sh <lesson_id>
+```
+
 ## File structure
 
 ```

@@ -202,9 +202,20 @@ If anything sounds wrong, fix `speech.txt` and regenerate. Delete the old `speec
 
 ## 7. Forced alignment (TextGrid)
 
-**This step is done by the user, not the agent.** Hand off `speech.wav` to the user and wait for them to return `speech.TextGrid` before continuing.
+Run the alignment script to produce `speech.TextGrid` from `speech.wav`:
 
-The player reads the `words` tier only. Words in the TextGrid must be lowercase and punctuation-free.
+```bash
+./scripts/align.sh <lesson_id>
+```
+
+**Safety check — only run this if the lesson folder contains exactly two files: `speech.txt` and `speech.wav`.** No more, no less. If `speech.TextGrid` already exists, or if translation files are already present, do not re-run the aligner. Verify first:
+
+```bash
+ls <lesson_id>/
+# Must show exactly: speech.txt  speech.wav
+```
+
+The script takes longer than other commands — allow a timeout of at least 5 minutes. The player reads the `words` tier only. Words in the TextGrid are lowercase and punctuation-free.
 
 ---
 
@@ -353,7 +364,7 @@ Work through this in order. Do not skip steps.
 - [ ] Print token list with the sanity-check command and review it
 - [ ] Run `gemini_tts.py` to generate `speech.wav`
 - [ ] Listen to the audio in full — fix any issues, regenerate if needed
-- [ ] **Hand `speech.wav` to the user and wait for them to return `speech.TextGrid`**
+- [ ] Verify lesson folder has exactly `speech.txt` and `speech.wav` (nothing else), then run `./scripts/align.sh <lesson_id>` with a 5-minute timeout
 - [ ] Write `translations.txt` line by line, grouping German tokens thoughtfully
 - [ ] Run the verification script — all 23 (or N) lines must show ✓
 - [ ] Write `literal_translations.txt` — show German word order and structure
