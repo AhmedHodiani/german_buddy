@@ -1,0 +1,117 @@
+1
+The title poses a genuine rhetorical question — Studieren im Ausland oder zu Hause? This is the kind of Erörterung (discursive essay) topic common in German B2 exams. The question invites a balanced argument, which is exactly what the story provides.
+
+zu Hause — at home. This is a fixed expression and must not be confused with nach Hause (homeward, motion). The preposition zu here has frozen into an adverbial phrase. You cannot substitute in Hause or im Hause in this meaning.
+
+2
+stellt sich diese Frage — asks herself this question. The reflexive verb sich stellen (eine Frage) means to pose a question to oneself. The reflexive pronoun sich is in the dative case here (she poses the question to herself), which is why it is sich rather than the accusative sich — though they happen to look identical in the third person. Dative reflexives appear when there is already a direct object in the sentence (die Frage).
+
+jeden Tag — every day. Accusative time expression: masculine der Tag → accusative jeden Tag. This construction answers "how often?" and always uses accusative without a preposition.
+
+3
+Passiv (passive voice). German passive is formed with werden + past participle. Here: werden … angeboten = are offered. The agent (who does the action) is expressed with von + dative: von deutschen Universitäten. In English the passive agent uses "by"; in German it uses von. The subject of the passive sentence (Viele Möglichkeiten) is the thing being offered, not the thing doing the offering.
+
+The past participle angeboten comes from anbieten (separable verb: an- + bieten). Separable verb past participles insert ge- between the prefix and the stem: an-ge-boten.
+
+4
+Relativsatz — relative clause. Die Universität, die sie ausgewählt hat, … The relative pronoun die matches the gender of the noun it refers to: die Universität is feminine, so the relative pronoun is also die. The relative clause contains a Perfekt verb (ausgewählt hat) and the finite verb goes to the very end of the clause. The whole relative clause is set off by commas on both sides.
+
+sich befinden — to be located (literally "to find oneself"). A common B2+ verb for stating where things are situated: Die Universität befindet sich in München. More formal and precise than simply ist.
+
+5
+obwohl — although, even though. Subordinating conjunction: the verb moves to the end of the obwohl-clause: obwohl das Leben im Ausland teuer ist. The main clause then follows and begins with the finite verb (verb-first, because the subordinate clause has occupied the first position): möchte Lena unbedingt gehen. This is the V2 rule: the finite verb is always second in a German main clause — if a subordinate clause fills position 1, the verb immediately follows before the subject.
+
+unbedingt — absolutely, at all costs, without fail. A strong adverb expressing determination. Nicht unbedingt means "not necessarily."
+
+6
+während (contrastive) — whereas, while. während can express simultaneous time (while doing something) or contrast between two groups (as here: some stay, others leave). When used contrastively it is close to wohingegen (whereas) in meaning. The verb goes to the end of the während-clause: im Heimatland bleiben.
+
+wagen — to dare, to venture. A strong regular verb. den Schritt wagen = to dare to take the step. ins Unbekannte = into the unknown. ins is a contraction of in + das (accusative), used here for direction/motion.
+
+7
+bevor — before. Subordinating conjunction, verb to end: sie eine Entscheidung trifft. Note trifft — the third-person singular of treffen (to meet, to make [a decision]). The expression eine Entscheidung treffen (to make a decision) is a fixed verb-noun collocation; you do not say eine Entscheidung machen.
+
+ihrer Freundin — her friend (dative feminine). mit always takes dative. die Freundin (feminine nominative) → dative: ihrer Freundin. The possessive also changes: ihr → ihrer in the dative feminine.
+
+8
+Konjunktiv II — würde + infinitive. Ich würde gerne … studieren expresses a wish or hypothetical intention. würde is the Konjunktiv II form of werden and is used with an infinitive at the end of the clause. This is the most common way to express wishes and hypotheticals at B2 level, especially with foreign-origin verbs or any verb where the actual Konjunktiv II form would sound stilted (e.g. studierte instead of würde studieren).
+
+gerne — gladly, with pleasure. Modifies the verb and indicates enjoyment or willingness. Gerne can be placed directly after würde or before the infinitive: Ich würde gerne … = Ich würde … gerne.
+
+9
+wäre — Konjunktiv II of sein (to be). The Konjunktiv II forms of sein, haben, and the modal verbs are always used directly (not with würde): wäre, hätte, könnte, müsste, dürfte, sollte, wollte. Saying es würde sein instead of es wäre is ungrammatical in standard German.
+
+eine große Chance — a great opportunity. Chance is feminine (die Chance) — a French loanword (la chance). für + accusative expresses purpose or beneficiary: für meine Zukunft = for my future.
+
+10
+wenn-conditional + Konjunktiv II. Wenn ich dort studiere, würde ich … This is the B2 conditional structure: wenn-clause in the present indicative (studiere) + main clause with Konjunktiv II (würde … kennenlernen). The present tense in the wenn-clause makes the condition open and possible; Konjunktiv II in the main clause expresses the hypothetical result.
+
+kennenlernen — to get to know, to meet (for the first time). A separable verb in the infinitive here; in a conjugated sentence the prefix splits: Ich lerne viele Menschen kennen.
+
+11
+sofern — provided that, as long as. A conditional conjunction similar to wenn but with the added nuance of "on the condition that." It sets a prerequisite. Verb goes to end: du ein Stipendium bekommst. The main clause response uses Konjunktiv II: wäre es möglich.
+
+definitiv — definitely. A direct English cognate. Used as an adverb of certainty in both spoken and written B2 German.
+
+12
+Passiv in a relative clause. das dir angeboten wurde — the relative pronoun das refers to das Stipendium (neuter). Inside the relative clause: angeboten wurde is passive Präteritum (simple past passive: wurde + past participle). dir is the dative of du — the scholarship was offered to you (indirect object). This combines three advanced structures: relative clause + passive voice + dative pronoun.
+
+Studiengebühren — tuition fees. A compound noun: Studien- (studies) + Gebühren (fees, plural of Gebühr). All costs associated with university study.
+
+13
+nachdem + Perfekt. Subordinating conjunction nachdem always takes the Perfekt (or Plusquamperfekt) in the subordinate clause, while the main clause uses the Präsens or Präteritum. This temporal sequence — past completed action → present consequence — is a fixed grammatical rule: Nachdem sie … gesammelt hat, trifft sie … Note the verb at the end of the subordinate clause: gesammelt hat (not hat gesammelt).
+
+ihre Entscheidung treffen — to make her decision. Entscheidung (f.) comes from entscheiden (to decide), a reflexive verb: sich entscheiden. treffen here is used in its collocation meaning "to make/take" (a decision, a meeting).
+
+14
+Passiv Präsens. werden + past participle: werden … vorbereitet. The agent von ihr (by her) identifies who performs the action. In German passive, the agent is optional — often the whole point of the passive is to omit the agent and focus on the action itself.
+
+Bewerbungsunterlagen — application documents. Compound noun: Bewerbung (application) + Unterlagen (documents, supporting materials). sorgfältig — carefully, thoroughly. A B2 adverb signalling precision and attention to detail.
+
+15
+sobald — as soon as. Temporal conjunction expressing immediate sequence: the moment the condition is met, the result follows. Verb to end: eingereicht sind. Note that eingereicht sind looks passive-like but is actually a state: the documents are in a submitted state (Zustandspassiv). das Warten — the waiting. Turning an infinitive into a noun (das Warten, das Lernen, das Sein) is a productive German pattern; all infinitive-nouns are neuter.
+
+16
+während (temporal). Here während expresses simultaneity: while she waits, she simultaneously improves. Compare with line 6 (contrastive) — context determines the meaning. The verb-final rule applies: sie wartet.
+
+verbessern — to improve. A regular verb with the prefix ver-. ihr Deutsch verbessern = to improve her German. Note that Deutsch takes no article here (language names are used without article when used as objects of practice/learning verbs).
+
+17
+Konjunktiv II ohne wenn — hypothetical without a wenn-clause. Ohne diese Erfahrung wäre mein Leben ärmer. The ohne-phrase replaces the wenn-clause and wäre in the main clause signals the hypothetical. This is equivalent to: Wenn sie diese Erfahrung nicht hätte, wäre ihr Leben ärmer. The inverted structure (condition implied, not stated) is typical of B2/C1 written style.
+
+ärmer — poorer (comparative of arm). Adjective comparatives in German: add -er (and umlaut where applicable): arm → ärmer, groß → größer, alt → älter.
+
+18
+Relativsatz with Perfekt. Die Studenten, die im Ausland studiert haben, … The relative pronoun die refers to die Studenten (feminine plural). Inside the relative clause: Perfekt — studiert haben — because the studying happened in the past relative to the reporting. berichten von + dative: berichten von bereichernden Erlebnissen. von always takes dative; bereichernden is the dative plural adjective ending (-en after von, for all genders and cases).
+
+bereichernde Erlebnisse — enriching experiences. bereichernd is the present participle of bereichern (to enrich) used as an adjective. Erlebnis (neuter) → plural Erlebnisse.
+
+19
+nachdem repeated. This second nachdem demonstrates the pattern once more: she has received (erhalten hat) the acceptance — completed action — and so the preparations begin. Zusage — acceptance, confirmation. Literally "saying yes to" (zu + sagen). The formal written acceptance of a place at a university.
+
+die Vorbereitungen — the preparations (plural). Vorbereitung comes from vorbereiten (separable: vor- + bereiten). die Vorbereitungen beginnen — the preparations begin — a common phrase for the start of any major undertaking.
+
+20
+sobald + future tense. Sobald ich in München bin, werde ich mich sofort einleben. The sobald-clause uses present tense (bin) to express a future condition — German commonly uses present tense for certain future events. The main clause uses future: werde … einleben (werden + infinitive at end).
+
+sich einleben — to settle in, to get accustomed to a new place. A reflexive separable verb: ein- + leben. ich lebe mich ein. sofort — immediately, right away. A strong adverb of immediacy, often paired with sobald.
+
+21
+obwohl after the main clause. Ihre Familie unterstützt sie, obwohl sie weit weg sein wird. The obwohl-clause can come after the main clause — it still has verb-final order: weit weg sein wird. The future sein wird (will be) is a Futur I construction: werden as auxiliary + infinitive sein at the end.
+
+weit weg — far away. A common fixed phrase: weit (far) + weg (away). weit can also precede a comparative: weit besser (far better), weit mehr (far more).
+
+22
+sofern after a colon. Sie weiß: Sofern sie fleißig bleibt, wird sie erfolgreich sein. The colon introduces what she knows — her inner conviction. sofern sets the condition; the main clause predicts the result with future tense: wird … sein. This structure (sofern + condition → future main clause) is a formal conditional pattern used in contracts, official language, and B2 writing.
+
+fleißig — diligent, hardworking. A key character-evaluation adjective in German. erfolgreich — successful. Compound: Erfolg (success) + -reich (rich/full of): literally "full of success."
+
+23
+bevor + separable verb in main clause. Bevor das Semester beginnt, nimmt Lena an einem Sprachkurs teil. teilnehmen (to take part, to attend) is separable: nimmt … teil. After the bevor-clause takes position 1, the main clause inverts: nimmt (verb) + Lena (subject) + an einem Sprachkurs (object) + teil (prefix at end).
+
+an einem Sprachkurs teilnehmen — to attend a language course. teilnehmen an + dative is the fixed preposition: an + dative (einem Kurs). This is a B2-level idiom for participating in organised learning events: an einem Seminar teilnehmen, an einem Kurs teilnehmen.
+
+24
+Relativsatz with reflexive and Perfekt. Das Leben, das sie sich vorgestellt hat, … The relative pronoun das refers to das Leben (neuter). Inside the clause: sich vorstellen (to imagine) — reflexive. In the Perfekt: vorgestellt hat. The reflexive pronoun sich also appears inside the relative clause. Note: three elements compete for the clause-final position (vorgestellt, hat, and the cluster) — German places the past participle before the auxiliary: vorgestellt hat, not hat vorgestellt.
+
+wird bald Wirklichkeit — will soon become reality. The verb werden here means "to become" (not the passive auxiliary). Wirklichkeit (f.) — reality, actuality. From wirklich (real, actual). A powerful closing sentence: the life she imagined is about to become real.

@@ -1121,5 +1121,37 @@
         "Understanding written notices and signs"
       ]
     }
+  },
+  {
+    "id": "Studieren_im_Ausland",
+    "title": "Studieren im Ausland oder zu Hause?",
+    "level": "B2",
+    "unit": 7,
+    "status": "available",
+    "description": "Lena weighs up studying abroad against staying home — a rich debate text packed with advanced grammar.",
+    "language_focus": {
+      "grammar": [
+        "Subordinating conjunctions with verb-final: obwohl, während, nachdem, bevor, sobald, sofern",
+        "Passive voice (Passiv): werden + past participle",
+        "Relative clauses (Relativsätze) with matching gender and case",
+        "Konjunktiv II: würde + infinitive for wishes and hypotheticals",
+        "Conditional sentences with wenn + Konjunktiv II",
+        "Perfekt in subordinate clauses after nachdem"
+      ],
+      "vocabulary": [
+        "Higher education: Universität, Stipendium, Studiengebühren, Semester, Studienplatz",
+        "Application process: Bewerbungsunterlagen, einreichen, Zusage, Voraussetzungen",
+        "Abstract nouns: Entscheidung, Erfahrung, Möglichkeit, Vorbereitung, Zukunft",
+        "Adjectives and adverbs: bereichernde, sorgfältig, definitiv, fleißig, erfolgreich",
+        "Expressing opinion: sich vorstellen, berichten von, wagen, sich einleben"
+      ],
+      "communicative_functions": [
+        "Constructing a balanced argument for and against a position",
+        "Expressing wishes, regrets, and hypothetical scenarios",
+        "Using subordinate clauses to show time, contrast, and conditions",
+        "Describing a decision-making process",
+        "Writing or speaking about studying and career plans"
+      ]
+    }
   }
 ]
