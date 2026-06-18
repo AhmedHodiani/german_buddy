@@ -1,0 +1,130 @@
+1
+von … bis — "from … to/until." A fixed preposition pair used for ranges: von Montag bis Freitag (Monday to Friday), von neun bis fünf (nine to five). Both prepositions take the dative case, though with day names there is no article so the case is invisible here.
+
+The days of the week — Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag — are all masculine nouns (der Montag) and always capitalised. German is the only major European language that capitalises all nouns, not just proper names.
+
+2
+Am Montag — am is the contraction of an + dem (at the). It is mandatory before days of the week: you cannot say an dem Montag. The same pattern applies to all days: am Dienstag, am Mittwoch, and so on, through to am Sonntag.
+
+aufwachen — a separable verb meaning "to wake up." The prefix auf- splits off and moves to the end of the clause: Sophia wacht auf. The infinitive is one word (aufwachen), but in a conjugated sentence the stem verb (wacht) stays in second position and the prefix (auf) goes to the very end. You will see this pattern throughout this story: anziehen → zieht … an, aufräumen → räumt … auf.
+
+früh — early. A simple adverb of time. Notice it sits between the verb and the separated prefix: wacht Sophia früh auf. German adverbs slot into the middle of the clause in this way.
+
+3
+möchte — the subjunctive (Konjunktiv II) form of mögen, used as a polite "would like." It behaves like a modal verb: möchte + infinitive at the end of the clause: sie möchte … gehen. Unlike English, German never splits the modal from its infinitive with other words in between — the infinitive always goes to the end.
+
+zur Arbeit gehen — a fixed phrase meaning "to go to work." zur is a contraction of zu + der (to the). You will also hear nach Hause gehen (to go home) — German uses different prepositions for different destinations.
+
+4
+anziehen — another separable verb: "to put on (clothing)." Literally "to pull on" (an = on, ziehen = to pull). The prefix an splits off: sie zieht … an. The dress, ihr blaues Kleid, sits between the verb and its prefix — this is normal German sentence structure with separable verbs.
+
+ihr blaues Kleid — "her blue dress." ihr is a possessive adjective (her). blaues is the adjective ending after a possessive in the accusative: das Kleid (neuter) → blaues in the accusative with a possessive before it (mixed declension). The adjective ending carries the gender signal that the possessive does not show.
+
+Frühstück machen — "to make breakfast." Frühstück is built from früh (early) + Stück (piece/bit): literally "the early piece." Germans machen Frühstück rather than saying they eat it — the making of breakfast is the focal activity.
+
+5
+lächeln — to smile. A regular verb with a slightly unusual stem (lächeln → lächelt). Compare lachen (to laugh, line 7) — lachen is louder and more open, lächeln is a quiet smile.
+
+spricht — the third-person singular of sprechen. This is a stem-vowel changing verb: ich spreche, du sprichst, er/sie spricht. The e → i change in the second and third person singular is one of the most common irregular patterns in German. You will see spricht again on line 8.
+
+mit Freunden — "with friends." mit always takes the dative case. Freund (friend, masculine) → plural Freunde → dative plural Freunden (dative plural adds -n to nouns that don't already end in -n). So mit einem Freund (with one friend, singular dative) becomes mit Freunden (with friends, plural dative).
+
+6
+mit einem Freund — "with a friend." mit takes dative. der Freund (masculine) → dative singular: einem Freund. Compare with the nominative: ein Freund. The dative masculine indefinite article changes from ein to einem — one of the most important dative patterns to memorise.
+
+7
+lachen über + accusative — "to laugh about." über here expresses the topic of laughter and takes the accusative: einen Fehler (accusative masculine: der Fehler → einen Fehler). Compare über with the dative on line 10 — über can take both cases depending on whether it expresses location (dative) or direction/topic (accusative).
+
+bei der Arbeit — "at work." bei always takes the dative. die Arbeit (feminine) → bei der Arbeit. bei is used for "at" with workplaces and institutions: bei der Arbeit, bei der Schule, bei der Bank.
+
+8
+sprechen über — same structure as lachen über. Notice that Sie here means "they" (the same group), not "she" — context tells us they are still talking together. Both lachen (line 7) and sprechen (line 8) are plural third-person forms.
+
+Spaß — fun, enjoyment (masculine: der Spaß). The phrase Spaß haben = to have fun. Spaß machen = to be fun. It appears here without an article because it is used in an abstract sense — Arbeit und Spaß as two concepts.
+
+9
+Sophias — the genitive of a proper name. German adds -s directly to names to show possession, just like English (but without the apostrophe): Sophias Schreibtisch = Sophia's desk. This is the simplest form of the genitive and the only one you need at A1.
+
+Schreibtisch — a compound noun: Schreib- (from schreiben, to write) + Tisch (table) = writing table = desk. German builds long compounds by joining nouns directly. The final noun always determines the gender: der Tisch (masculine) → der Schreibtisch.
+
+unordentlich — messy, disorderly. Built from un- (not) + ordentlich (orderly/tidy). ordentlich itself comes from Ordnung (order). The un- prefix negates adjectives and adverbs in German exactly as "dis-" or "un-" does in English: ordentlich/unordentlich, glücklich/unglücklich, möglich/unmöglich.
+
+10
+verschüttet — spills/tips over. verschütten is a regular verb. The prefix ver- often signals an action that goes wrong or to excess: verschütten (to spill), vergessen (to forget, line 21), verlieren (to lose).
+
+auf ihren Dokumenten — "on her documents." auf + dative for location (where the coffee lands and stays). die Dokumente (plural) → dative plural: ihren Dokumenten. ihren is the dative plural possessive (ihr → ihren). Compare with accusative auf in line 20 (auf den Markt — motion, where she is going).
+
+11
+aufräumen — to tidy up, to clean up. A separable verb: auf- + räumen. räumt … auf. The direct object alles (everything) sits between the verb and its prefix: räumt alles auf.
+
+sagt sie — post-dialogue verb-subject inversion. Whenever a quoted sentence comes first, the attribution verb and subject invert: sagt sie, not sie sagt. You saw this throughout Anna kauft Brot (fragt er, antwortet Thomas) and Hallo ich bin (fragt Sara, antwortet Miguel). It is a fixed rule of German grammar.
+
+12
+hat … Arbeit — haben + accusative for "to have work." viel Arbeit = a lot of work. viel (much/a lot of) takes no article before uncountable nouns: viel Arbeit, viel Zeit, viel Stress.
+
+Am Donnerstag — Thursday. The days of the week in order: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. Mittwoch (Wednesday, literally "mid-week") is the only day not derived from a god's name.
+
+13
+kann nicht finden — "cannot find." Modal verb structure: kann (position 2) + … + finden (infinitive at end). The negation nicht sits directly before the infinitive it negates: kann … nicht finden. Compare: sie kann einen Bericht finden (she can find a report) → sie kann einen Bericht nicht finden (she cannot find a report).
+
+einen Bericht — accusative masculine: der Bericht (the report) → einen Bericht (a report, accusative). This is the standard masculine accusative change: der → den (definite), ein → einen (indefinite).
+
+14
+alleine — alone, by oneself. An adjective/adverb used as a predicate: sie ist alleine. Also written allein. It implies physical solitude without necessarily being lonely — contrast with einsam (lonely, emotionally, line 24).
+
+sich wünschen — "to wish for." A reflexive verb taking a dative reflexive pronoun: sie wünscht sich (she wishes herself). This is different from the accusative reflexive — the pronoun here is the indirect object (she wishes for herself). Ruhe (quiet/peace, feminine) is the direct object: sie wünscht sich Ruhe = she wishes herself quiet = she wants peace and quiet.
+
+15
+vermissen — to miss (a person or place). A regular verb with the ver- prefix. The structure is simply vermissen + accusative: sie vermisst den Park (she misses the park). Note that vermissen is used for things you miss in the emotional sense — it is not the verb for "to miss a bus" (that is verpassen).
+
+16
+langsam — slow/slowly. Used here as a predicate adjective (der Computer ist langsam). langsam also works as an adverb without any change: sie geht langsam (she walks slowly). This is unlike English, where slow and slowly are different forms.
+
+17
+zu viel — too much. zu (too) + viel (much): zu viel Arbeit = too much work. zu + adjective/adverb is the standard structure for "too": zu lang (too long), zu teuer (too expensive), zu laut (too loud).
+
+nicht glücklich — not happy. nicht negates the predicate adjective glücklich. Position of nicht: it comes directly before the element it negates. Here it negates the adjective: ist nicht glücklich. If it negated the whole sentence it would come at the end: sie ist glücklich nicht — but this is wrong; nicht before a predicate adjective is always placed directly before that adjective.
+
+18
+denkt — thinks. denken is a regular verb in the present tense: ich denke, du denkst, er/sie denkt. Note the colon in Sie denkt: — German uses a colon before a character's direct thought, exactly as it does before quoted speech.
+
+möchte hier nicht arbeiten — "would like not to work here." Modal + adverb + negation + infinitive at end. The infinitive (arbeiten) always goes to the very end of the clause, even after negation. Compare line 13: kann … nicht finden.
+
+19
+Am Samstag — on Saturday. Samstag is the standard German word for Saturday; some dialects use Sonnabend. Both are correct, but Samstag is used everywhere in Germany.
+
+Simple predicate statement: Sophia ist glücklich — no separable verb, no modal, no reflexive. This deliberate simplicity after the heavy Thursday and Friday lines gives the learner (and Sophia) a moment of relief.
+
+20
+Es ist Wochenende! — "It's the weekend!" A fixed exclamatory expression. Wochenende (neuter, das Wochenende) takes no article here — it is used in the same way as saying "It's summer!" or "It's Sunday!"
+
+auf den Markt — "to the market." auf + accusative for motion toward a surface or open area. der Markt (masculine) → accusative: den Markt. Compare auf ihren Dokumenten (line 10) — same preposition but dative for location, accusative here for direction.
+
+21
+liest — reads. lesen is a stem-vowel changing verb: ich lese, du liest, er/sie liest (e → ie). Another common irregular pattern alongside sprechen → spricht.
+
+im Park — "in the park." im = in + dem (dative). der Park (masculine) → im Park. Location: she is already in the park, so dative is used. Compare: sie geht in den Park (she goes into the park, accusative — motion toward).
+
+vergisst — forgets. vergessen is an irregular verb: ich vergesse, du vergisst, er/sie vergisst (e → i, same pattern as sprechen). The prefix ver- often implies a failure or unintended consequence.
+
+22
+putzt — cleans. putzen is a regular verb. Sophia putzt ihr Haus — ihr Haus is a neuter accusative (das Haus → ihr Haus, no change in accusative neuter). neuter nouns do not change between nominative and accusative, making them the simplest case to handle.
+
+23
+mag es, wenn — "likes it when." mögen (to like) + es as a placeholder object + wenn-clause. When wenn introduces a subordinate clause, the verb moves to the end: ihr Haus sauber ist, not ist sauber. This is the fundamental rule for all subordinating conjunctions in German — the verb goes last.
+
+sauber — clean, tidy. A simple adjective: das Haus ist sauber. Compare ordentlich (neat, well-ordered) and unordentlich (line 9) — sauber describes physical cleanliness, ordentlich describes tidiness and organisation.
+
+24
+schaut — watches, looks. schauen is a regular verb: ich schaue, du schaust, er/sie schaut. In southern Germany and Austria, schauen is used where northern Germans say gucken or kucken.
+
+ihren Lieblingsfilm — "her favourite film." ihren is the accusative masculine possessive (ihr + en because Film is masculine and in the accusative position). Lieblings- is a prefix meaning "favourite": Lieblingsfilm, Lieblingsessen (favourite food), Lieblingsfarbe (favourite colour).
+
+sich fühlen — to feel (emotionally). A reflexive verb: fühlen alone means to feel physically (einen Stoff fühlen = to feel a fabric). With sich it expresses emotional states: sich müde fühlen (to feel tired), sich einsam fühlen (to feel lonely).
+
+einsam — lonely. Carries an emotional weight that alleine (line 14) does not. alleine = physically alone; einsam = emotionally lonely, longing for connection. Sophia is home alone and has everything she needs — but she misses her colleagues.
+
+25
+ihre Kollegen — "her colleagues." ihre is the nominative/accusative plural possessive. die Kollegen is plural — no article change needed. Kollege comes from the Latin collega, via the same root as English "colleague."
+
+sich freuen auf + accusative — "to look forward to." A reflexive verb with a fixed preposition. auf takes the accusative for the thing being anticipated: auf Montag. The literal meaning is "to rejoice oneself toward Monday" — that is exactly what Sophia does. After a lonely Sunday, she misses her colleagues and finds meaning in the week ahead. The story ends where it began.

@@ -62,6 +62,38 @@
     }
   },
   {
+    "id": "Von_Montag_bis_Sonntag",
+    "title": "Von Montag bis Sonntag",
+    "level": "A1",
+    "unit": 1,
+    "status": "available",
+    "description": "Follow Sophia through a full working week — from Monday morning excitement to Sunday evening longing.",
+    "language_focus": {
+      "grammar": [
+        "Days of the week with am: am Montag, am Dienstag …",
+        "Separable verbs in context: aufwachen, anziehen, aufräumen",
+        "Modal verbs: möchte (would like), kann (can/is able to)",
+        "Reflexive verbs: sich wünschen, sich fühlen, sich freuen",
+        "Adjectives as predicates: glücklich, unordentlich, alleine, einsam",
+        "Negation with nicht: ist nicht glücklich, möchte nicht arbeiten"
+      ],
+      "vocabulary": [
+        "Days of the week: Montag through Sonntag",
+        "Work life: Arbeit, Schreibtisch, Bericht, Dokumente, Kollegen, Computer",
+        "Emotions: glücklich, unordentlich, alleine, einsam, Stress, Ruhe",
+        "Daily routine: aufwachen, Frühstück machen, Kleid anziehen, aufräumen",
+        "Weekend: Wochenende, Markt, Park, Lieblingsfilm, putzen"
+      ],
+      "communicative_functions": [
+        "Narrating a sequence of events across different days",
+        "Expressing emotions and inner states",
+        "Describing a problem at work",
+        "Contrasting a stressful workweek with a relaxing weekend",
+        "Expressing what you miss and look forward to"
+      ]
+    }
+  },
+  {
     "id": "Das_Alphabet_und_Aussprache",
     "title": "Das Alphabet und Aussprache",
     "level": "A1",

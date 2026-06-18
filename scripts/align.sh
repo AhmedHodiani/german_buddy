@@ -33,7 +33,7 @@ if [ "${#files[@]}" -ne 2 ] || \
     exit 1
 fi
 
-docker run --rm -it \
+docker run --rm \
     -v "${LESSON_DIR}:/data" \
     -v "$HOME/.mfa/mfa_root:/mfa" \
     mmcauliffe/montreal-forced-aligner:latest \
