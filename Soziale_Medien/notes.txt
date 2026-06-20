@@ -1,0 +1,125 @@
+1
+Vorteil oder Nachteil? — a classic German essay title structure, posing a binary question to frame a balanced argument. This pattern (Thema: Vorteil oder Nachteil? / Pro oder Kontra? / Fluch oder Segen?) is used extensively in B2 writing exams. The colon separates the topic from the question.
+
+2
+das Teilen — Nominalisierung. The infinitive teilen (to share) is turned into a noun by capitalising it and adding the neuter article das. This is one of the most productive patterns in German: any infinitive can become a neuter noun. das Teilen, das Lernen, das Reisen — all formed the same way. Here it acts as the direct object of liebt: sie liebt das Teilen.
+
+nutzt — uses. nutzen is a regular verb: ich nutze, du nutzt, er/sie nutzt. Note the z before the -t ending — this is because the stem already ends in tz, so no extra t is added (unlike e.g. arbeiten → er arbeitet).
+
+3
+einerseits — on one hand. The first half of the correlative pair einerseits … andererseits. They do not have to appear in the same sentence — here einerseits opens line 3 and andererseits opens line 4. Both trigger V2 word order when in position 1: einerseits helfen … (verb directly after).
+
+dabei, mit Freunden in Kontakt zu bleiben — Infinitiv mit zu after dabei. The construction helfen + dabei + Infinitiv mit zu is a fixed B2 pattern: helfen dabei, etwas zu tun (to help with doing something). in Kontakt bleiben is a fixed phrase: to stay in contact.
+
+4
+andererseits — on the other hand. Paired with einerseits from line 3. Together they frame the central tension of the text: social media is helpful (line 3) but also a time sink (line 4).
+
+dass sie … verbringt — dass-clause. dass is a subordinating conjunction: verb goes to the end of the clause. verbringt is the finite verb. Note that zu viel Zeit verbringen is a fixed collocation: to spend too much time.
+
+5
+das Vernetzen — Nominalisierung. From vernetzen (to connect, to network). As a subject: Das Vernetzen … ist … The verbal noun carries the full meaning of the action and nominalises it for abstract discussion — typical of B2 written register.
+
+einer der größten Vorteile — one of the greatest advantages. This is a superlative genitive construction: einer + der + superlative adjective + genitive plural noun. die Vorteile (plural) → der Vorteile (genitive plural). einer (masculine nominative) because Vorteil is masculine.
+
+6
+Außerdem — furthermore, in addition. A common connective adverb that adds information. Position 1 here triggers inversion: Außerdem ist es … (verb second). außerdem is additive — it does not signal contrast or consequence, only addition.
+
+es ist möglich + Infinitiv mit zu — it is possible to … A very common impersonal construction. es is a placeholder subject; the real content comes in the infinitive clause. Note the comma before the infinitive phrase: es ist möglich, wichtige Informationen … zu verbreiten.
+
+7
+Relativsatz. Die Plattformen, die sie täglich nutzt, … The relative pronoun die refers to die Plattformen (feminine plural). Both the head noun and the relative pronoun are die because the plural of all genders uses die. The relative clause has the verb at the end (nutzt) and is enclosed by commas on both sides.
+
+vor allem — above all, mainly. A fixed adverbial phrase: vor (before) + allem (everything, dative of alles). Used to single out the most important item in a list.
+
+8
+Allerdings — however, though. A concessive adverb that introduces a qualification or counterpoint. It can appear at position 1 (as here, strongly contrastive) or mid-sentence after the verb (as in line 14). At position 1 it always triggers inversion: Allerdings verbreiten sich …
+
+Falschinformationen — compound noun: falsch (false) + Informationen (information). German builds compound nouns by joining words directly without spaces. The last element determines gender and plural: die Informationen → die Falschinformationen.
+
+sich verbreiten — to spread (reflexive). The verb verbreiten (to spread, to disseminate) becomes reflexive when something spreads by itself: Gerüchte verbreiten sich (rumours spread). Compare: sie verbreiten Nachrichten (they spread news — transitive, active).
+
+9
+versuchen + Infinitiv mit zu — to try to do something. versuchen is always followed by zu + infinitive when it takes an infinitive complement: Mia versucht, … zu überprüfen. The comma before the infinitive phrase is obligatory when there is a long or complex infinitive clause.
+
+zu überprüfen — to check, to verify. überprüfen is a non-separable prefix verb (über- cannot split off). So the infinitive with zu is simply: zu überprüfen — the zu comes before the whole verb, not inside it. Compare separable: aufzustellen (line 15), wegzulegen (line 14).
+
+10
+Das ständige Vergleichen — the constant comparing. Nominalisierung again. ständig (constant, adjective) takes an adjective ending before the noun: das ständige Vergleichen (neuter, nominative, definite article → -e ending). This is a sophisticated nominalization: adjective + verbal noun.
+
+dennoch — nevertheless, yet. Like allerdings, dennoch concedes a point while maintaining a contrast. Here it appears mid-sentence (position 3, after subject and verb), which is perfectly natural: Das … Vergleichen kann dennoch … When dennoch is mid-sentence, there is no inversion.
+
+beeinträchtigen — to impair, to damage, to negatively affect. A B2+ verb. The prefix be- makes it transitive (takes an accusative object): das Selbstbewusstsein beeinträchtigen.
+
+11
+Sowohl … als auch — both … and. A correlative conjunction connecting two noun phrases of equal weight. The verb agrees with the whole combined subject: sowohl positive als auch negative Inhalte beeinflussen (plural → beeinflussen). Note: als auch — not und auch or sondern auch.
+
+die Stimmung der Nutzer — the mood of the users. der Nutzer is the genitive plural of der Nutzer (user). Agent nouns ending in -er have the same form in all cases in the plural: der Nutzer, die Nutzer, der Nutzer, den Nutzern.
+
+12
+Relativsatz. Die Bilder, die sie sieht, … Again, die refers to die Bilder (neuter plural → plural die). sieht is the third-person form of sehen (irregular: e → ie in 2nd and 3rd person singular). The relative clause sits between two commas, immediately after its head noun.
+
+bearbeitet — edited, processed. Past participle of bearbeiten used as a predicate adjective. In digital contexts bearbeitet means digitally edited or filtered, which is precisely the critical point being made about social media images.
+
+13
+Deshalb — therefore, that is why. A causal adverb: the reason was given (lines 10–12), and deshalb introduces the consequence. Position 1 here → inversion: Deshalb beschließt Mia. Compare daher (lines 15, 22) — they are near-synonyms; deshalb is slightly more colloquial, daher slightly more formal.
+
+beschließen zu + Infinitiv — to decide to do something. beschließen (to decide) takes an infinitive complement with zu: beschließt Mia, … umzugehen.
+
+umzugehen — Infinitiv mit zu from umgehen (separable: um- + gehen). In separable verbs, zu is inserted between the prefix and the stem: um + zu + gehen = umzugehen. bewusster mit sozialen Medien umgehen = to deal with social media more consciously.
+
+14
+Es fällt ihr schwer + Infinitiv mit zu — it is hard for her to … A very common impersonal structure. es is placeholder, ihr is dative (for her), schwer is the predicate adjective. The infinitive clause at the end says what is hard: das Handy … wegzulegen.
+
+allerdings mid-sentence. Here allerdings appears in position 3 (after subject + verb): Es fällt ihr allerdings schwer. In this position there is no inversion — allerdings simply softens or qualifies what is being said.
+
+wegzulegen — Infinitiv mit zu from weglegen (separable: weg- + legen). zu inserts between prefix and stem: weg + zu + legen = wegzulegen. weglegen means to put away, to set aside.
+
+15
+daher — therefore, hence. Slightly more formal synonym of deshalb. Like all connective adverbs, it triggers V2 when in position 1: Daher beginnt sie …
+
+beginnen zu + Infinitiv — to begin to do. beginnen takes zu + infinitive: beginnt sie, … aufzustellen. The comma before the infinitive phrase is required.
+
+aufzustellen — Infinitiv mit zu from aufstellen (separable: auf- + stellen). zu inserts: auf + zu + stellen = aufzustellen. aufstellen means to set up, to establish (rules, structures).
+
+die Nutzung — Nominalisierung via -ung suffix. From nutzen (to use) → die Nutzung (the use/usage). The -ung suffix turns verbs into feminine nouns: nutzen → die Nutzung, vorbereiten → die Vorbereitung, entscheiden → die Entscheidung. This is one of the most productive nominalization patterns in German.
+
+16
+Das Festlegen — Nominalisierung of festlegen (separable). The infinitive-as-noun of a separable verb stays written as one word: das Festlegen, das Aufstellen, das Weglegen. von Grenzen (of limits) — von + dative: die Grenzen → von Grenzen (no article needed in this generic sense).
+
+ist … geworden — Perfekt of werden (to become). werden is used here as a full verb meaning to become, not as a passive auxiliary. The Perfekt of werden as a full verb uses sein: ist geworden.
+
+17
+Hingegen — on the other hand, by contrast. A contrastive adverb similar to andererseits but stronger and more formal. It introduces a direct opposite or surprising contrast. Position 1 here → inversion: Hingegen fühlt sie sich …
+
+abgehängt — left behind, disconnected. Past participle of abhängen (to hang from; colloquially: to leave behind). In the colloquial sense: sich abgehängt fühlen = to feel left out, to feel like you're missing out (FOMO in modern language).
+
+18
+Sowohl … als auch mid-sentence. Here the correlative pair connects two direct objects (die Vorteile / die Nachteile) rather than subjects. Both are accusative: die Vorteile, die Nachteile.
+
+müssen bedacht werden — modal + Passiv. Passiv with a modal verb: modal (müssen, position 2) + past participle (bedacht) + werden (infinitive, end of clause). This is a key B2 structure: Das muss berücksichtigt werden. Die Regel muss eingehalten werden.
+
+19
+Relativsatz with Perfekt. Die Freunde, die sie online kennengelernt hat, … The relative clause contains a Perfekt verb: kennengelernt hat. hat goes to the very end of the relative clause (it is the finite auxiliary). kennengelernt is the past participle of kennenlernen.
+
+inzwischen — meanwhile, by now. A time adverb expressing that a situation has developed over time. sind inzwischen echte Freunde = have since become real friends. Very common in B2 narratives to show change over time.
+
+20
+Dennoch — nevertheless, yet. Position 1 here → inversion: Dennoch ist persönlicher Kontakt … dennoch acknowledges the value of online friendships (line 19) while asserting that in-person contact remains irreplaceable.
+
+durch nichts zu ersetzen — irreplaceable, impossible to replace. An Infinitiv mit zu structure with passive meaning: etwas ist zu + Infinitiv expresses possibility or necessity in a passive sense. durch nichts (by nothing) = not by anything. Equivalent to: kann durch nichts ersetzt werden (can be replaced by nothing).
+
+21
+Das Ziel, eine gesunde Balance zu finden — the goal of finding a healthy balance. The infinitive phrase eine gesunde Balance zu finden is an appositive to das Ziel — it explains what the goal is. This construction (noun + comma + Infinitiv mit zu) is a sophisticated B2 pattern. entscheidend — decisive, crucial. From entscheiden (to decide) + -d (present participle as adjective) + -end.
+
+22
+Bildschirmzeit — screen time. Compound: Bildschirm (screen) + Zeit (time). schrittweise — gradually, step by step. From Schritt (step) + weise (manner suffix, like English -wise). A B2 adverb common in texts about behaviour change.
+
+23
+außerdem again at position 1 — additive, building on line 22 (she reduces screen time, and furthermore she starts going outside more).
+
+mehr Zeit draußen zu verbringen — to spend more time outside. draußen is an adverb of place (outside, outdoors). Zeit verbringen is a fixed collocation: to spend time. The Infinitiv mit zu wraps the whole phrase: mehr Zeit draußen zu verbringen.
+
+24
+Einerseits … andererseits in a single sentence. Both halves in one line for a punchy conclusion. This compressed form is typical in spoken German and in essay conclusions. The two verbs reflect the two sides: ist (describing the difficulty) and fühlt sich (describing the reward).
+
+danach — afterwards, after that. A temporal adverb: da (there/then) + nach (after). It refers to the activity of limiting screen time and going outdoors. The story ends on a positive note — the difficulty is acknowledged (einerseits), but the outcome is better wellbeing (andererseits), which is the lesson's central message.

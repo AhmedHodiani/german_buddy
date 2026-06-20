@@ -1153,5 +1153,37 @@
         "Writing or speaking about studying and career plans"
       ]
     }
+  },
+  {
+    "id": "Soziale_Medien",
+    "title": "Soziale Medien: Vorteil oder Nachteil?",
+    "level": "B2",
+    "unit": 7,
+    "status": "available",
+    "description": "Mia reflects on the pros and cons of social media — a discursive text packed with connective adverbs and advanced grammar.",
+    "language_focus": {
+      "grammar": [
+        "Connective adverbs: allerdings, dennoch, hingegen, außerdem, deshalb, daher",
+        "Correlative pairs: einerseits … andererseits, sowohl … als auch",
+        "Nominalisierung: das Teilen, das Vernetzen, das Vergleichen, die Nutzung, das Festlegen",
+        "Infinitiv mit zu: in Kontakt zu bleiben, umzugehen, wegzulegen, aufzustellen",
+        "Separable infinitives with zu: wegzulegen (weglegen), aufzustellen (aufstellen)",
+        "Relativsätze with matching gender and tense"
+      ],
+      "vocabulary": [
+        "Social media: Plattform, Inhalte, Falschinformationen, Selbstbewusstsein, Bildschirmzeit",
+        "Discourse: Vorteil, Nachteil, Vergleichen, Balance, Grenzen, bewusst",
+        "Verbs of reflection: versuchen, beschließen, bemerken, beeinträchtigen, reduzieren",
+        "Abstract nouns: das Teilen, das Vernetzen, die Nutzung, das Festlegen, das Ziel",
+        "Evaluative adjectives: unrealistisch, bearbeitet, entscheidend, schrittweise"
+      ],
+      "communicative_functions": [
+        "Presenting a balanced argument with contrasting connectors",
+        "Expressing additions and consequences with außerdem, deshalb, daher",
+        "Conceding a point with allerdings and dennoch",
+        "Describing both sides of an issue with einerseits … andererseits",
+        "Writing a structured discursive paragraph on a social topic"
+      ]
+    }
   }
 ]
