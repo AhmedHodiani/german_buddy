@@ -1219,5 +1219,41 @@
         "Talking about language learning goals and achievements"
       ]
     }
+  },
+  {
+    "id": "Freizeit_und_Hobbys",
+    "title": "Freizeit und Hobbys",
+    "level": "B1",
+    "unit": 8,
+    "status": "available",
+    "description": "Sophie and Jonas explore each other's hobbies — a story that revisits all five modal verbs, separable verbs, both past tenses, cases, and comparatives through the lens of free time.",
+    "language_focus": {
+      "grammar": [
+        "All five modal verbs in present tense: möchte, können, wollen, sollen, dürfen, müssen",
+        "Modal verbs in Präteritum: wollte, hatte",
+        "Separable verbs conjugated and split: ruft an, lädt ein, hörte auf, hat teilgenommen",
+        "Separable Infinitiv mit zu: mitzumachen, auszuprobieren",
+        "Dativ: seit einem Jahr, hilft ihr, ihrem Bruder, ihm, an der Musikschule, aus Niederlagen",
+        "Akkusativ: deine Gitarre, die ersten drei Akkorde, einen Kurs, einen Yogakurs",
+        "Adjective comparison: schwieriger als, interessanter als, schneller als, gesünder als, fleißiger als",
+        "Superlativ: am wichtigsten",
+        "Perfekt with haben: hat erzählt, hat gespielt, hat verloren, hat teilgenommen",
+        "Präteritum narrative: machte, hörte auf, wollte, hatte"
+      ],
+      "vocabulary": [
+        "Hobbys und Sport: schwimmen, Tennis, Gitarre spielen, Schwimmbad, Turnier, trainieren",
+        "Music: Instrument, Akkord, Lied, Musikschule, Kurs, vorspielen, ausprobieren",
+        "Emotions and reactions: begeistert, geduldig, kreativ, leider, fleißig",
+        "Time expressions: seit einem Jahr, zweimal pro Woche, letzten Monat, seitdem",
+        "Useful phrases: es macht Spaß, aus Niederlagen lernen, anfangen mit, aufhören mit"
+      ],
+      "communicative_functions": [
+        "Talking about hobbies and free-time activities",
+        "Expressing ability, desire, permission, obligation with modal verbs",
+        "Comparing activities using comparatives and superlatives",
+        "Narrating past events with both Perfekt and Präteritum",
+        "Making suggestions and giving friendly advice"
+      ]
+    }
   }
 ]
