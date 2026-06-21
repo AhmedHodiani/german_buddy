@@ -1185,5 +1185,39 @@
         "Writing a structured discursive paragraph on a social topic"
       ]
     }
+  },
+  {
+    "id": "Lernen_einer_Fremdsprache",
+    "title": "Lernen einer Fremdsprache",
+    "level": "B1",
+    "unit": 8,
+    "status": "available",
+    "description": "Lukas decides to learn Spanish — a story that weaves all five modal verbs, separable verbs, cases, comparatives, and both past tenses into one journey.",
+    "language_focus": {
+      "grammar": [
+        "All five modal verbs in present tense: können, müssen, dürfen, sollen, wollen",
+        "Modal verbs in Präteritum: wollte, hatte, musste",
+        "Separable verbs conjugated and split: fängt an, lädt herunter, macht auf, schlägt nach, vorlesen, hat abgelegt",
+        "Akkusativ: direct objects with ein/eine and adjective endings",
+        "Dativ: mit einem Sprachkurs, im Wörterbuch, einem Sprachpartner, seinem Lehrer",
+        "Adjective comparison: schwieriger als, leichter als, schwerer als, am schwierigsten",
+        "Perfekt with haben and sein: hat gemacht, hat gedankt, ist geflogen, hat kennengelernt",
+        "Präteritum narrative: wollte, brauchte, hatte, lernte, dachte, sagte"
+      ],
+      "vocabulary": [
+        "Language learning: Sprachkurs, Lehrbuch, Vokabeln, Wörterbuch, Sprachpartner, Prüfung",
+        "Progress: Fortschritte machen, bestehen, fließend sprechen, kommunizieren",
+        "Habits and routine: jeden Morgen, jeden Abend, früh morgens, täglich",
+        "Adjectives: schwierig, leicht, geduldig, fleißig, unbekannt, mündlich",
+        "Travel context: reisen, fliegen, Spanien, sprechen, kennenlernen"
+      ],
+      "communicative_functions": [
+        "Expressing ability, obligation, permission, instruction, and desire with modal verbs",
+        "Narrating a learning journey using both Perfekt and Präteritum",
+        "Comparing difficulty of skills using comparatives and superlatives",
+        "Describing a daily routine with time adverbs and separable verbs",
+        "Talking about language learning goals and achievements"
+      ]
+    }
   }
 ]
